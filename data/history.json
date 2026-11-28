@@ -3024,5 +3024,15 @@
     "post_id": "18389100109234950",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-11-28T22:07:22.119194+00:00",
+    "topic": "RBI SEBI tech security regulations",
+    "caption": "Heartbleed exposed how a single integer overflow in OpenSSL\u2019s heartbeat extension allowed attackers to read up to 64KB of adjacent memory, compromising private keys across global financial infrastructure. While RBI and SEBI have since tightened cryptographic key management standards for regulated entities, the 2014 breach remains a stark reminder that regulatory frameworks often lag behind the speed of zero-day exploitation. As detailed by The Hacker News (https://thehackernews.com/2014/04/heartbleed-bug.html), how are you validating that your legacy OpenSSL dependencies are truly patched against memory disclosure vectors?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a fragmented digital memory block with a subtle red highlight on one specific segment, symbolizing data leakage. The background features abstract, cool-toned geometric shapes representing secure financial networks, with a single warm orange accent indicating the vulnerability point. Clean lines, modern editorial style, no text, no logos, no glowing shields or padlocks.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1795903631/threads_bot/gmsibncaaehjb0thdwse.jpg",
+    "post_id": "18100470674682750",
+    "source_url": "",
+    "source_title": ""
   }
 ]
