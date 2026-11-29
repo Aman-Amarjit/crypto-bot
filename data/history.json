@@ -3034,5 +3034,15 @@
     "post_id": "18100470674682750",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-11-29T22:08:29.429442+00:00",
+    "topic": "data breaches security leaks",
+    "caption": "Webz.io is normalizing access to stolen data by offering self-service dark web APIs with free monthly credits, effectively turning breach intelligence into a commodity. As reported by Google News (https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzEyYWpYWUc0NnNyRVBVc3Q3TGlKNnpKS2txYW5Xc05nQW9HbzJZY29xMUtGNjJkU2xuM0pNVkZtcnAwd2VzOWpManFqRTd5WEhxbXZMaHp6Q2UtYlk4eG1lZklBQ216d3B1YjNIVmJSdXFLZkg4M1llYU01NXpWOUNhTl9vUndtVldodGVHdWliQjVkU3huS29YQUxqNFBUODhVWFNWaUNVZjRWdXpaaVp3ekQyVWM?oc=5), this shift to automated, low-friction access raises the bar for threat detection. How are you currently validating the provenance of threat intel feeds to ensure they aren't just repackaged leaks?",
+    "image_prompt": "A minimalist flat-vector illustration of a sleek, modern API interface floating in a void, with data packets flowing from a central hub into a dark, abstract network. The color palette features deep charcoal, muted slate blue, and subtle amber highlights to indicate active data streams. The composition emphasizes connectivity and automated flow, avoiding any human figures, shields, or binary code. Clean lines, high contrast, editorial tech style.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1795990098/threads_bot/tqi3mgh4tfhc1q5ojdsv.jpg",
+    "post_id": "18216925984363156",
+    "source_url": "",
+    "source_title": ""
   }
 ]
