@@ -758,5 +758,10 @@
     "timestamp": "2026-11-27T21:10:36.671246+00:00",
     "question": "How are you adapting your zero-trust architecture to secure ephemeral serverless functions that execute with short-lived credentials but lack persistent identity context, especially when those functions initiate outbound calls to untrusted third-party APIs?",
     "post_id": "18105427757381771"
+  },
+  {
+    "timestamp": "2026-11-29T20:26:42.191733+00:00",
+    "question": "When implementing zero-trust network access for microservices, how do you balance the overhead of continuous mutual TLS authentication with the performance requirements of high-throughput APIs, especially when dealing with dynamic service discovery and short-lived certificate lifecycles?",
+    "post_id": "18042782306814772"
   }
 ]
