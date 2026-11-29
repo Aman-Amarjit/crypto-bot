@@ -43312,3 +43312,161 @@ Execution Completed Successfully!
 Published Post ID: 18100470674682750
 Timestamp: 2026-11-28T22:07:22.121501+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-11-29T11:49:36.743569+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'data breaches security leaks'
+Requesting content generation for topic: 'data breaches security leaks'...
+Fetching latest news headlines from Google News for query: 'data breaches security leaks (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzdlUGRoYWVaa05aaVJxdzhGVnJfOHhQNk9BWk9KRnZuYVV0cWQ0UWdKMkZMRlRKRUdsZzg4WHpxalBVQWluV1hxRG9UamlXcVdEVTd3aUVFTGlEQ0swMGU3VXZmRlBvcm5LZEU1bXBxTWZ1aFI5bElyTklLQ2RQN3ZONmVnOTFMaTVQSGdWQ2U5UF9Cb1E?oc=5
+Failed to decode URL: None
+Successfully retrieved 1 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzdlUGRoYWVaa05aaVJxdzhGVnJfOHhQNk9BWk9KRnZuYVV0cWQ0UWdKMkZMRlRKRUdsZzg4WHpxalBVQWluV1hxRG9UamlXcVdEVTd3aUVFTGlEQ0swMGU3VXZmRlBvcm5LZEU1bXBxTWZ1aFI5bElyTklLQ2RQN3ZONmVnOTFMaTVQSGdWQ2U5UF9Cb1E?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The global regulatory crackdown on Meta smart glasses signals a critical shift in how we handle ambient data collection. As reported by Google News (https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzdlUGRoYWVaa05aaVJxdzhGVnJfOHhQNk9BWk9KRnZuYVV0cWQ0UWdKMkZMRlRKRUdsZzg4WHpxalBVQWluV1hxRG9UamlXcVdEVTd3aUVFTGlEQ0swMGU3VXZmRlBvcm5LZEU1bXBxTWZ1aFI5bElyTklLQ2RQN3ZONmVnOTFMaTVQSGdWQ2U5UF9Cb1E?oc=5), these devices are now under intense scrutiny for potential surveillance risks. How are you currently auditing the data retention policies of wearable IoT devices in your environment?
+  - Image Prompt: A minimalist flat-vector illustration of a sleek, modern smart glasses frame floating in a clean, abstract space. The lenses are depicted as translucent geometric shapes that refract a stream of abstract, colorful data nodes rather than showing a human eye. The color palette uses cool slate blues, soft whites, and subtle amber accents to suggest regulatory attention and data flow. The style is premium editorial concept art, avoiding any human figures, text, or generic cybersecurity symbols like shields or padlocks. The composition is balanced and airy, focusing on the intersection of hardware and intangible data streams.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20sleek%2C%20modern%20smart%20glasses%20frame%20floating%20in%20a%20clean%2C%20abstract%20space.%20The%20lenses%20are%20depicted%20as%20translucent%20geometric%20shapes%20that%20refract%20a%20stream%20of%20abstract%2C%20colorful%20data%20nodes%20rather%20than%20showing%20a%20human%20eye.%20The%20color%20palette%20uses%20cool%20slate%20blues%2C%20soft%20whites%2C%20and%20subtle%20amber%20accents%20to%20suggest%20regulatory%20attention%20and%20data%20flow.%20The%20style%20is%20premium%20editorial%20concept%20art%2C%20avoiding%20any%20human%20figures%2C%20text%2C%20or%20generic%20cybersecurity%20symbols%20like%20shields%20or%20padlocks.%20The%20composition%20is%20balanced%20and%20airy%2C%20focusing%20on%20the%20intersection%20of%20hardware%20and%20intangible%20data%20streams.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2 for model 'flux' failed: 503 Server Error: Service Unavailable for url: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20sleek%2C%20modern%20smart%20glasses%20frame%20floating%20in%20a%20clean%2C%20abstract%20space.%20The%20lenses%20are%20depicted%20as%20translucent%20geometric%20shapes%20that%20refract%20a%20stream%20of%20abstract%2C%20colorful%20data%20nodes%20rather%20than%20showing%20a%20human%20eye.%20The%20color%20palette%20uses%20cool%20slate%20blues%2C%20soft%20whites%2C%20and%20subtle%20amber%20accents%20to%20suggest%20regulatory%20attention%20and%20data%20flow.%20The%20style%20is%20premium%20editorial%20concept%20art%2C%20avoiding%20any%20human%20figures%2C%20text%2C%20or%20generic%20cybersecurity%20symbols%20like%20shields%20or%20padlocks.%20The%20composition%20is%20balanced%20and%20airy%2C%20focusing%20on%20the%20intersection%20of%20hardware%20and%20intangible%20data%20streams.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Retrying in 5s...
+Attempt 2/2: Model 'flux' queue full (402).
+Model 'flux' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'turbo'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20sleek%2C%20modern%20smart%20glasses%20frame%20floating%20in%20a%20clean%2C%20abstract%20space.%20The%20lenses%20are%20depicted%20as%20translucent%20geometric%20shapes%20that%20refract%20a%20stream%20of%20abstract%2C%20colorful%20data%20nodes%20rather%20than%20showing%20a%20human%20eye.%20The%20color%20palette%20uses%20cool%20slate%20blues%2C%20soft%20whites%2C%20and%20subtle%20amber%20accents%20to%20suggest%20regulatory%20attention%20and%20data%20flow.%20The%20style%20is%20premium%20editorial%20concept%20art%2C%20avoiding%20any%20human%20figures%2C%20text%2C%20or%20generic%20cybersecurity%20symbols%20like%20shields%20or%20padlocks.%20The%20composition%20is%20balanced%20and%20airy%2C%20focusing%20on%20the%20intersection%20of%20hardware%20and%20intangible%20data%20streams.?nologo=true&width=1024&height=1024&model=turbo&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'turbo' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'turbo' queue full (402).
+Model 'turbo' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'default'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20sleek%2C%20modern%20smart%20glasses%20frame%20floating%20in%20a%20clean%2C%20abstract%20space.%20The%20lenses%20are%20depicted%20as%20translucent%20geometric%20shapes%20that%20refract%20a%20stream%20of%20abstract%2C%20colorful%20data%20nodes%20rather%20than%20showing%20a%20human%20eye.%20The%20color%20palette%20uses%20cool%20slate%20blues%2C%20soft%20whites%2C%20and%20subtle%20amber%20accents%20to%20suggest%20regulatory%20attention%20and%20data%20flow.%20The%20style%20is%20premium%20editorial%20concept%20art%2C%20avoiding%20any%20human%20figures%2C%20text%2C%20or%20generic%20cybersecurity%20symbols%20like%20shields%20or%20padlocks.%20The%20composition%20is%20balanced%20and%20airy%2C%20focusing%20on%20the%20intersection%20of%20hardware%20and%20intangible%20data%20streams.?nologo=true&width=1024&height=1024&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'default' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'default' queue full (402).
+Model 'default' queue limits reached. Trying next fallback model...
+
+[ImageGenerator] All Pollinations models failed: All models in the Pollinations chain failed.
+[ImageGenerator] Attempting fallback to Cloudflare Workers AI...
+[Cloudflare] Using configured account ID: 84bcc34d21378ce5ed2097b5831114f3
+[Cloudflare] Generating image using model: @cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Cloudflare Workers AI failed: 410 Client Error: Gone for url: https://api.cloudflare.com/client/v4/accounts/84bcc34d21378ce5ed2097b5831114f3/ai/run/@cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Falling back to Hugging Face FLUX.1-schnell...
+
+[HuggingFace] Attempt 1/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 1/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 20s...
+[HuggingFace] Attempt 2/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 2/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 40s...
+[HuggingFace] Attempt 3/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 3/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 80s...
+[HuggingFace] Attempt 4/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 4/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+Hugging Face fallback also failed after 4 attempts.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 67, in patched_create_connection
+    return _orig_create_connection(address, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 974, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 245, in _generate_huggingface
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 170, in run_post
+    image_bytes = generator.generate_image(image_prompt)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 106, in generate_image
+    return self._generate_huggingface(prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 278, in _generate_huggingface
+    raise RuntimeError(
+RuntimeError: Hugging Face fallback also failed after 4 attempts.
