@@ -763,5 +763,10 @@
     "timestamp": "2026-11-29T20:26:42.191733+00:00",
     "question": "When implementing zero-trust network access for microservices, how do you balance the overhead of continuous mutual TLS authentication with the performance requirements of high-throughput APIs, especially when dealing with dynamic service discovery and short-lived certificate lifecycles?",
     "post_id": "18042782306814772"
+  },
+  {
+    "timestamp": "2026-12-01T01:52:41.955287+00:00",
+    "question": "In the context of multi-tenant Kubernetes environments with shared service accounts, how do you enforce zero-trust network segmentation to prevent lateral movement from a compromised Pod to the cluster API server, given that standard Network Policies cannot restrict traffic destined for the kubelet or CRI endpoints?",
+    "post_id": "17980244813937102"
   }
 ]
