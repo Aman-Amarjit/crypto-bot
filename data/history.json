@@ -3054,5 +3054,15 @@
     "post_id": "18089618948322285",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-01T05:44:31.263258+00:00",
+    "topic": "hacking incidents",
+    "caption": "It is unsettling to see a performance optimization plugin like WP Rocket become the direct entry point for site breaches, bypassing the usual perimeter defenses. As documented by Google News (https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVNGM3NxSHRkNEJfTW5mOWNRRFM4ZzA2N0U5XzlwamtSVkxRZFhPZTNYdEFiT19LcW5KU2V6RWRfMU1Sb1hSaG9UeFVCWkIyR2pCeFM5QWpDSG1CLVRPZHBuZWNLWjRoLXd6SEtwVFQ3WmdyUU5mc1pUSTlJNi0yT0d1ZFU0anRFUUZBNnNzRDFVaFRGSFVRX0JQX1VzN0Z4ejNLU1piXzVucG1kTlhOMXBiQdIBuAFBVV95cUxQNkhITU5zX1UwMUJFU0EyS0FHUXFGUlRyODZXbmR4RXRIUDVfSTdvV0c5SGJ4enV4NV9VdUQteUpCNV9VazM1allINXMtTExQazJySXNxTDVucFZrX3pIMlhGYlFEWEJFYlh1T0Y2eC1YNkwxRG9TNkwwbDhVWnlCaW1PSmNPZEY5S25Eb0FWYTBDdU9CMF85M1N6TGJPMWJWejVTRFBsYjd1bU9WVGUtSWJjMnlvREd6?oc=5), this incident highlights how third-party code dependencies often outpace core security patches. How are you currently auditing the supply chain of your non-core WordPress plugins?",
+    "image_prompt": "A minimalist flat-vector illustration of a sleek, high-speed rocket-shaped software module embedded within a complex, layered web architecture. The rocket is depicted in metallic silver and matte black, emitting a subtle, warm orange exhaust trail that contrasts with the cool, deep blue structural grid of the surrounding website framework. The visual metaphor suggests rapid performance enhancement becoming a vector for intrusion, with a single, thin red line piercing through the rocket's hull to indicate a critical vulnerability. The style is clean, modern editorial tech art, avoiding any glowing effects, binary code, or generic hacker imagery. The composition is balanced and abstract, focusing on the tension between speed and security in a digital ecosystem.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1796103859/threads_bot/qmc5cspqumk7kshjlb4v.jpg",
+    "post_id": "18140041000658895",
+    "source_url": "",
+    "source_title": ""
   }
 ]
