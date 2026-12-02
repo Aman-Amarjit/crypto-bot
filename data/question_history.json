@@ -768,5 +768,10 @@
     "timestamp": "2026-12-01T01:52:41.955287+00:00",
     "question": "In the context of multi-tenant Kubernetes environments with shared service accounts, how do you enforce zero-trust network segmentation to prevent lateral movement from a compromised Pod to the cluster API server, given that standard Network Policies cannot restrict traffic destined for the kubelet or CRI endpoints?",
     "post_id": "17980244813937102"
+  },
+  {
+    "timestamp": "2026-12-02T10:45:42.325737+00:00",
+    "question": "When migrating legacy monoliths to microservices, how do you enforce zero-trust network segmentation without introducing unacceptable latency overhead? Specifically, what strategies do you use to balance the computational cost of mutual TLS handshakes and dynamic service mesh policies with the strict low-latency requirements of high-throughput APIs?",
+    "post_id": "18656705470034730"
   }
 ]
