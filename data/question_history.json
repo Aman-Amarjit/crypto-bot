@@ -773,5 +773,10 @@
     "timestamp": "2026-12-02T10:45:42.325737+00:00",
     "question": "When migrating legacy monoliths to microservices, how do you enforce zero-trust network segmentation without introducing unacceptable latency overhead? Specifically, what strategies do you use to balance the computational cost of mutual TLS handshakes and dynamic service mesh policies with the strict low-latency requirements of high-throughput APIs?",
     "post_id": "18656705470034730"
+  },
+  {
+    "timestamp": "2026-12-03T15:00:19.087427+00:00",
+    "question": "When implementing mutual TLS for your service mesh, are you relying on short-lived certificates from an internal CA to avoid the operational burden of managing key rotation across hundreds of pods, or are you sticking to long-lived certs? How do you handle the race condition where a pod restarts before its previous certificate expires, potentially causing a brief window of authentication failure?",
+    "post_id": "17968717893252530"
   }
 ]

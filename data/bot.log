@@ -43940,3 +43940,27 @@ Configuration validated successfully.
 ⚠️  A post was published 70 min ago (from data/thought_history.json). Use --force to override.
 🛑 Skipping run to avoid spammy posting. Use --force to override.
 ============================================================
+============================================================
+Threads Daily Question Bot Execution Started: 2026-12-03T15:00:09.961906+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Generating daily question via Groq...
+
+Generated Question:
+  When implementing mutual TLS for your service mesh, are you relying on short-lived certificates from an internal CA to avoid the operational burden of managing key rotation across hundreds of pods, or are you sticking to long-lived certs? How do you handle the race condition where a pod restarts before its previous certificate expires, potentially causing a brief window of authentication failure?
+
+Publishing question post to Threads...
+Creating Threads text container...
+Text container created successfully. ID: 18126457180933887
+Waiting 3 seconds before first status check...
+Checking container status (Attempt 1/10)...
+Container status: 'FINISHED'
+Publishing text post to Threads...
+Successfully published text post to Threads! Post ID: 17968717893252530
+Saving question to history log...
+============================================================
+Daily Question Posted Successfully!
+Post ID: 17968717893252530
+Timestamp: 2026-12-03T15:00:19.088014+00:00 UTC
+============================================================
