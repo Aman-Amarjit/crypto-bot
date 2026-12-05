@@ -44135,3 +44135,51 @@ Comments Auto-Reply Routine Completed. Published 0 replies.
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-05T00:14:35.758270+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-05T11:48:46.391526+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'dark web leaks'
+Requesting content generation for topic: 'dark web leaks'...
+Fetching latest news headlines from Google News for query: 'dark web leaks (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlpTcFdNdEJDTFluWTdaUHllZG9OVjVpcm9XVTBiQkJoVDVqSG1xaU5QRFp4bmJ5aGttOXdIeGNzd3FYUngtUlpzQ0ZSZFNmQmRUNEwxc0xfajlONERsR2xfMWV4LUxPQ1UwSnlOWVJuS1hqVU91Nng2V0Z2Mll1dUdGZlZobFJH?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEM2TDVGMDE0eVBrNGVjejRjYnhjdTZ5eFBoakV6Z2FJWGJ3ck03SEI1Rk05M21rRVhIX3JwNzVydVpMeWlCdVhPb3gtTnUwUVBQWVZSc29ZRGhEU3o4OUREUU9QN0dtdHlhZWZWbURjLS1MaWNLYTFsbmdSQUlhdFpxd1NEUkVxME00TUQ2eEhPRmRSNXp0QWtlRXRZQTdYaEFLTGtHeGlfZlRr0gGyAUFVX3lxTE5uNmg3VVMwajNrS2MwZEtsUV9XSk5RMnNXQnVGbnBndkFiMmxDSDFDbnUzakUyTEJIWE1Fa1ppdjdaTGxFNmtUb1k2clBCTENvYlVFQ0Z5cy1NN2VyWVhiT3pKRURWV0ZNY0t6R0FaZkdueXE4Ty0wQzRnNDdibkFlVzFsWURReFJyZGw3eWJBeW4waUxKVm1BdjR1TkUxRDR1dHA4OE5aeHdRaE43cWNYZWc?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qMjJseE5mcXZ3STBfM0hKcGRBRk1tUGNyWDRWVWJNZnVJR1h0OThQQTlZdkV6TVRrLWRFcDhqWUNrVVFFR19JaUFMTTRzX3YzY2pnTGVEVWhQbUsxaExn?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihgFBVV95cUxPcjA0SFAwdGdsQ3l1ZjBmYlJiUlJIb2J6MHpJeVhZUDlyUU5CLWxJcWxZTTBBVERWbnJrdXEzQWQycG9NTU1Yc210UVd3Z3NJVnU3VXRzcVpNNkU3SzZvcFJzNy1GNjh5UlV1N1J1R19lelQ5M3FHbnFGejdKWEJIeWZoV2s4QQ?oc=5
+Failed to decode URL: None
+Successfully retrieved 4 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlpTcFdNdEJDTFluWTdaUHllZG9OVjVpcm9XVTBiQkJoVDVqSG1xaU5QRFp4bmJ5aGttOXdIeGNzd3FYUngtUlpzQ0ZSZFNmQmRUNEwxc0xfajlONERsR2xfMWV4LUxPQ1UwSnlOWVJuS1hqVU91Nng2V0Z2Mll1dUdGZlZobFJH?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: Jensen Huang’s recent congressional testimony has drawn sharp criticism for lacking technical substance, a gap that feels glaring when discussing the complex realities of AI infrastructure and data sovereignty. As highlighted by the coverage (https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlpTcFdNdEJDTFluWTdaUHllZG9OVjVpcm9XVTBiQkJoVDVqSG1xaU5QRFp4bmJ5aGttOXdIeGNzd3FYUngtUlpzQ0ZSZFNmQmRUNEwxc0xfajlONERsR2xfMWV4LUxPQ1UwSnlOWVJuS1hqVU91Nng2V0Z2Mll1dUdGZlZobFJH?oc=5), the disconnect between executive narrative and engineering truth is widening. When policy-makers rely on high-level abstractions rather than architectural specifics, how do we ensure regulatory frameworks actually address the underlying security vulnerabilities in these systems?
+  - Image Prompt: A minimalist editorial illustration depicting a fragmented digital structure collapsing into abstract geometric shards, symbolizing a disconnect between surface-level narratives and deep technical reality. Use a cool palette of slate blue, charcoal, and muted silver with sharp, clean lines. The composition should feel modern and architectural, avoiding any human figures or generic tech icons. Focus on the tension between a solid, intact upper layer and a dissolving, complex lower layer, representing the gap between testimony and technical truth.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20editorial%20illustration%20depicting%20a%20fragmented%20digital%20structure%20collapsing%20into%20abstract%20geometric%20shards%2C%20symbolizing%20a%20disconnect%20between%20surface-level%20narratives%20and%20deep%20technical%20reality.%20Use%20a%20cool%20palette%20of%20slate%20blue%2C%20charcoal%2C%20and%20muted%20silver%20with%20sharp%2C%20clean%20lines.%20The%20composition%20should%20feel%20modern%20and%20architectural%2C%20avoiding%20any%20human%20figures%20or%20generic%20tech%20icons.%20Focus%20on%20the%20tension%20between%20a%20solid%2C%20intact%20upper%20layer%20and%20a%20dissolving%2C%20complex%20lower%20layer%2C%20representing%20the%20gap%20between%20testimony%20and%20technical%20truth.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1796471334/threads_bot/wzxpa2pafgm5vlyma3hs.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (755) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Container created successfully. ID: 18126645115933887
+Waiting 3 seconds before first status check...
+Checking container status (Attempt 1/10)...
+Container status: 'FINISHED'
+Publishing container to Threads...
+Successfully published post to Threads! Post ID: 17925615828530344
+Saving execution metadata to history log...
+============================================================
+Execution Completed Successfully!
+Published Post ID: 17925615828530344
+Timestamp: 2026-12-05T11:49:07.821154+00:00 UTC
+============================================================
