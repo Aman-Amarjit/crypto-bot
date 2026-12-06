@@ -44583,3 +44583,51 @@ Comments Auto-Reply Routine Completed. Published 0 replies.
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-06T21:39:31.403316+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-06T22:20:58.996217+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'cyber warfare'
+Requesting content generation for topic: 'cyber warfare'...
+Fetching latest news headlines from Google News for query: 'cyber warfare (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiygFBVV95cUxQUldxdWpoOHExYnF6c1hlVEkzckV1RnhOYm9wSzE1ZXE2RjhYb3BKQnloU1czUnJ3cVJwVlZRTzNBR3Qta2NNZU8xcFpVTFlfVi1IajRaOWpkc21jOFoyVkhxTnJodGcyLXE3ak1pcnR1ZkthaUNxWlJGMUdOdEZiTTY1bmZHRDl2YnpDZnNnWmd3aXNfaUJwSGVoMlhZcmpDeDQ3dWl4TEZHQnpEYXVtQjZ1WmpuTGRRT21iQnpjVnh2UEVMMXlSS05n?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzZHSlhyNURmcV9teXdjbjdvdGUxa0V3TmVQakx6eFp4bHJKN3A0Q2phN2VYa1l3aklzNW43bWJEalFOOUZvVFpuODk1UVl1cmZzcHNXYmw4bUlSTnVUUldBcExtM1U0Q2ZQaGI0UHI3Ylo4d2NBdDZzWVNjcXA0enVzQ0I?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3pSa1YyVnhoaVQwOHppRUx0dVFKSlgzTkhHY19XdGVteWtnRjg4UU53RmJvX1dIV1RKOUF3dUNIeWQycXk4Y01SNDdYc05oVXZkSkpMTHhsUHVmVmhKMWJFVWFOVVplajh6NWh5dXhRUDVWbzJ2X2lKQldOb29sc2NWRmpMdGh2RWVKdE5XdF9ScTg?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMic0FVX3lxTFBYNDMwNXlBV09VOTFtY2xyV3NTenVRWU9jWTF3bG1KaGJhTkZnMzUtamplYmN5c3J1ZzFIV1dHQU9WODZTQnZ4T0dhV2J4MmMwY3lPU1pmRi1HNEcwTnpidTYyYXN3TjVPUnZON0laZkQ3NlU?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMiygFBVV95cUxQUldxdWpoOHExYnF6c1hlVEkzckV1RnhOYm9wSzE1ZXE2RjhYb3BKQnloU1czUnJ3cVJwVlZRTzNBR3Qta2NNZU8xcFpVTFlfVi1IajRaOWpkc21jOFoyVkhxTnJodGcyLXE3ak1pcnR1ZkthaUNxWlJGMUdOdEZiTTY1bmZHRDl2YnpDZnNnWmd3aXNfaUJwSGVoMlhZcmpDeDQ3dWl4TEZHQnpEYXVtQjZ1WmpuTGRRT21iQnpjVnh2UEVMMXlSS05n?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ❌ Failed (attempt 1/3). Issues:
+  - The caption claims the backlash is over the company's 'deep ties to surveillance and cyber warfare infrastructure.' The source headline only mentions 'backlash' and 'Palantir holiday party' without specifying the reason as 'cyber warfare infrastructure.' While Palantir is known for surveillance, the specific characterization of 'cyber warfare infrastructure' is not present in the provided source text and constitutes an unsupported detail or scope creep relative to the provided headline.
+  [FactChecker] Running fact-check on attempt 2...
+  [FactChecker] ❌ Failed (attempt 2/3). Issues:
+  - SCOPE CREEP: The caption characterizes the incident as highlighting 'growing friction between tech giants and local civic spaces,' which is a broad generalization not supported by the specific headline about a single art space facing backlash.
+  - FABRICATED STATS/CLAIMS: The caption describes Palantir as a 'major surveillance contractor' and refers to 'data-heavy firms.' While Palantir is a data analytics company, the specific label 'surveillance contractor' and the framing of 'data-heavy firms' are interpretive characterizations not explicitly present in the provided source headline, which only identifies the company as 'Palantir'.
+Groq API Error (429): {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 945, Requested 68. Please try again in 779.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 156, in run_post
+    content = groq.generate_content(topic)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 174, in generate_content
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 168, in generate_content
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
