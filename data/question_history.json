@@ -788,5 +788,10 @@
     "timestamp": "2026-12-05T20:23:32.913109+00:00",
     "question": "When implementing zero-trust architecture for microservices, how do you balance the operational overhead of mutual TLS with the latency requirements of high-frequency synchronous API calls, particularly when handling mTLS handshake caching and certificate rotation without causing service disruption?",
     "post_id": "17936523171422365"
+  },
+  {
+    "timestamp": "2026-12-06T20:24:42.872730+00:00",
+    "question": "When implementing zero-trust network access for microservices, how do you balance the latency overhead of continuous mutual TLS authentication against the risk of certificate pinning failures during rolling deployments in high-availability Kubernetes clusters?",
+    "post_id": "18403664803203380"
   }
 ]
