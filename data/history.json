@@ -3074,5 +3074,15 @@
     "post_id": "17925615828530344",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-07T13:08:46.177062+00:00",
+    "topic": "cyber warfare",
+    "caption": "Microsoft Exchange is currently facing active exploitation of CVE-2026-145693, a zero-day with no available patch. This unpatched state leaves organizations exposed to immediate compromise as attackers leverage the flaw in real-time, as reported by Google News (https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5). What specific monitoring strategies are you deploying to detect this active attack vector?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a fragmented digital architecture. A central, hexagonal node representing a server is cracked open, with jagged red fissures spreading outward into a cool blue grid. The style is clean and editorial, using sharp geometric shapes and a limited palette of slate grey, electric blue, and alert red. No text, no logos, no human figures, no glowing shields, no binary code rain. Focus on the structural integrity breaking under pressure.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1796648914/threads_bot/lrz7ymk3rlaa1vsnqxkn.jpg",
+    "post_id": "18480550771138729",
+    "source_url": "",
+    "source_title": ""
   }
 ]

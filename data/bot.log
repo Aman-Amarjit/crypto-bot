@@ -44631,3 +44631,59 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-07T13:08:22.976259+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'cyber warfare'
+Requesting content generation for topic: 'cyber warfare'...
+Fetching latest news headlines from Google News for query: 'cyber warfare (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMidkFVX3lxTE5yOGt6VE9JbGF1Sm80eVNJcXZfX0hwY0wza2hUV0VSMmRaMG1ub21sWXI5bzBleWQyWTcyZjMyZGdMalV4akMzX1JMYkQydm9zQVFub0lNaW1BbnpOMWktdFdsbTlZVFVSUHJrc2dKT2gtc0xsUmc?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMifEFVX3lxTE11clRQT05jbEZaWXlnM3hqQTRud2xoOGtlOU1EeENuMFgxSGNRc3JBQkVBQ0tKbkxlZVNNbEotellqOS1JcWhwbWtnTXNwNDNpd1d6Q0NsZDk2RzM0UjZkcERvTmFseFotWDJrbjlpbTFoUjd6XzZXRVg0R2g?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzZHSlhyNURmcV9teXdjbjdvdGUxa0V3TmVQakx6eFp4bHJKN3A0Q2phN2VYa1l3aklzNW43bWJEalFOOUZvVFpuODk1UVl1cmZzcHNXYmw4bUlSTnVUUldBcExtM1U0Q2ZQaGI0UHI3Ylo4d2NBdDZzWVNjcXA0enVzQ0I?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ❌ Failed (attempt 1/3). Issues:
+  - FABRICATED STATS/CLAIMS: The caption claims that 'this unpatched vulnerability forces administrators to rely on immediate network segmentation and strict access controls.' The provided source headline only states that the zero-day is under active attack with no patch available. It does not mention specific mitigation strategies like network segmentation or access controls, nor does it state that these are 'forced' by the vulnerability. This adds unsupported operational advice/claims not present in the source text.
+Groq API Error (429): {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 402, Requested 979. Please try again in 22.86s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+  [FactChecker] Running fact-check on attempt 3...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: Microsoft Exchange is currently facing active exploitation of CVE-2026-145693, a zero-day with no available patch. This unpatched state leaves organizations exposed to immediate compromise as attackers leverage the flaw in real-time, as reported by Google News (https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5). What specific monitoring strategies are you deploying to detect this active attack vector?
+  - Image Prompt: A minimalist flat-vector illustration depicting a fragmented digital architecture. A central, hexagonal node representing a server is cracked open, with jagged red fissures spreading outward into a cool blue grid. The style is clean and editorial, using sharp geometric shapes and a limited palette of slate grey, electric blue, and alert red. No text, no logos, no human figures, no glowing shields, no binary code rain. Focus on the structural integrity breaking under pressure.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20fragmented%20digital%20architecture.%20A%20central%2C%20hexagonal%20node%20representing%20a%20server%20is%20cracked%20open%2C%20with%20jagged%20red%20fissures%20spreading%20outward%20into%20a%20cool%20blue%20grid.%20The%20style%20is%20clean%20and%20editorial%2C%20using%20sharp%20geometric%20shapes%20and%20a%20limited%20palette%20of%20slate%20grey%2C%20electric%20blue%2C%20and%20alert%20red.%20No%20text%2C%20no%20logos%2C%20no%20human%20figures%2C%20no%20glowing%20shields%2C%20no%20binary%20code%20rain.%20Focus%20on%20the%20structural%20integrity%20breaking%20under%20pressure.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1796648914/threads_bot/lrz7ymk3rlaa1vsnqxkn.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (572) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Container created successfully. ID: 18126865525933887
+Waiting 3 seconds before first status check...
+Checking container status (Attempt 1/10)...
+Container status: 'FINISHED'
+Publishing container to Threads...
+Successfully published post to Threads! Post ID: 18480550771138729
+Saving execution metadata to history log...
+============================================================
+Execution Completed Successfully!
+Published Post ID: 18480550771138729
+Timestamp: 2026-12-07T13:08:46.179752+00:00 UTC
+============================================================
