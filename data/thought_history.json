@@ -668,5 +668,10 @@
     "timestamp": "2026-12-06T17:10:56.184855+00:00",
     "thought": "OAuth 2.0 implementations often fail to validate the state parameter correctly. This allows attackers to inject malicious redirect URIs, hijacking the authorization flow and stealing user tokens. I have seen this bypass multi-factor authentication entirely. CVE-2021-44228 affected Apache Tomcat; how many of your services still trust implicit redirects?",
     "post_id": "17986903893122898"
+  },
+  {
+    "timestamp": "2026-12-07T21:54:56.637856+00:00",
+    "thought": "LockBit 3.0 operators now automate initial access via compromised RDP credentials. This shift reduces dwell time by deploying their custom loader within minutes of login. The loader bypasses standard EDR heuristics by injecting code into trusted system processes. Recent takedowns revealed over 10,000 unique RDP endpoints exposed to this specific vector in 2023, so how are you validating session integrity on your perimeter?",
+    "post_id": "18135765098491595"
   }
 ]
