@@ -798,5 +798,10 @@
     "timestamp": "2026-12-08T01:55:03.587610+00:00",
     "question": "How are you validating the provenance and integrity of third-party container images in your CI/CD pipeline to mitigate supply-chain risks, and what specific policies do you enforce during the admission control phase to prevent unauthorized or tampered artifacts from reaching production?",
     "post_id": "18153099361564295"
+  },
+  {
+    "timestamp": "2026-12-08T23:29:58.807624+00:00",
+    "question": "How do you audit and restrict the eBPF capabilities of your CI/CD runners to prevent attackers from leveraging kernel-level access to dump secrets or exfiltrate data before sandbox isolation fails?",
+    "post_id": "18105168335184890"
   }
 ]
