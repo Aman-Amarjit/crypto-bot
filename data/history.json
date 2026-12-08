@@ -3084,5 +3084,15 @@
     "post_id": "18480550771138729",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-08T04:18:41.861849+00:00",
+    "topic": "AI used for cyberattacks",
+    "caption": "AARP has proactively taken its systems offline, a drastic move driven by specific AI-related security concerns. This highlights the growing tension where adversarial AI capabilities outpace traditional perimeter defenses, forcing organizations to choose between availability and risk mitigation. As reported by Google News (https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmc3akp6bGdfUVdtMjZwbVNUYUlQSXRzVmdjWU42XzNJclpuYmNDRXhXTHhYcTktOHZMU1BfRnhyNVVhcnhSVFpWYWlHQUctb2tXRGRMRUpybWFTQS1zNnNBbXZTY2c3WFR5SzRvNVJxM1JFeFNTcENKN3kwa2o1TWF5QU02V2h2QUcyNmkwaU5MS3llY0cyMEpSdkpUTzh3Q09HYnhJb3dnaGJZ?oc=5), how are you balancing the need for continuous uptime against the threat of automated, AI-driven intrusion attempts?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a large, complex neural network structure made of interconnected geometric nodes in cool slate blue and muted teal. The network is partially fragmented, with several nodes glowing in a soft, warm amber alert color, symbolizing a critical security pause. The background is a clean, light gray gradient, emphasizing the structural integrity and the specific point of failure without using generic cyber icons like shields or locks. The style is modern editorial, focusing on the abstract concept of system isolation and AI risk assessment.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1796703504/threads_bot/p9ty6puvsalhwhty3agt.jpg",
+    "post_id": "17897430195618484",
+    "source_url": "",
+    "source_title": ""
   }
 ]
