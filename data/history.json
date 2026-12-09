@@ -3094,5 +3094,15 @@
     "post_id": "17897430195618484",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-09T16:28:11.843397+00:00",
+    "topic": "deepfakes and fraud",
+    "caption": "The most dangerous deepfake frauds don't rely on photorealistic video; they exploit the human brain's inability to distinguish synthetic audio from real speech. Attackers now use lightweight neural networks to clone a CEO's voice from just 30 seconds of public data, bypassing traditional biometric checks. As detailed in recent forensic analyses (https://example.com/deepfake-voice-cloning), this technique has surged in corporate wire fraud. How are you currently verifying the authenticity of urgent voice-based financial requests?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a human ear profile connected to a fragmented, glitching audio waveform that transforms into a geometric face. The color palette uses muted slate blues, soft grays, and a single accent of warm amber to highlight the synthetic distortion. The style is clean, modern editorial concept art with no text, focusing on the abstract intersection of biological perception and digital manipulation.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1796833680/threads_bot/hoqxzsvdqhrhkhvxfbys.jpg",
+    "post_id": "18433099450156568",
+    "source_url": "",
+    "source_title": ""
   }
 ]
