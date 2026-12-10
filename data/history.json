@@ -3104,5 +3104,15 @@
     "post_id": "18433099450156568",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-10T17:59:55.559451+00:00",
+    "topic": "AI surveillance",
+    "caption": "The attack vector has shifted from simple phishing to social engineering AI agents. Threat actors are deploying ClickFix lures that trick users into installing OpenCode, an autonomous AI agent, which then silently exfiltrates local data. As detailed by Google News (https://news.google.com/rss/articles/CBMisgFBVV95cUxObkJMdF9uek9xNmxDQXNBbFhGU2NsQjRhdHE1NmVKRDdXUk1iZW9OX3NiQjZvRkFiekppWXJLQ3BaMWpTU21peGtfd3htckNRYmt0aXJvOTdHT2FiYzJXZWlEYWMxTUdkWW1NWVNqM2FUYm81ZUpJeVNoZlNlclpYeDdEMUo3RkZJZk8xaDg1SDI3TUVBWUxCSHo0akE3SHBKQ0t5WGxNaVpES1k0UWRwcmtn?oc=5), how are you currently sandboxing untrusted AI toolchains to prevent this kind of agent-based data theft?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a sleek, abstract robotic arm with a soft, glowing interface, gently but firmly grasping a translucent, multi-layered data cube. The background is a clean, light gray gradient with subtle geometric grid lines, suggesting a digital workspace. The color palette features cool slate blues, soft whites, and a single accent of warm amber light emanating from the data cube to signify extraction. The style is modern editorial, clean, and professional, avoiding any cyberpunk or hacker aesthetics. No text or logos.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1796925584/threads_bot/qtrfb3osnanqvpqzjq2a.jpg",
+    "post_id": "18036901640886028",
+    "source_url": "",
+    "source_title": ""
   }
 ]
