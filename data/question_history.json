@@ -803,5 +803,10 @@
     "timestamp": "2026-12-08T23:29:58.807624+00:00",
     "question": "How do you audit and restrict the eBPF capabilities of your CI/CD runners to prevent attackers from leveraging kernel-level access to dump secrets or exfiltrate data before sandbox isolation fails?",
     "post_id": "18105168335184890"
+  },
+  {
+    "timestamp": "2026-12-10T02:56:10.432870+00:00",
+    "question": "When implementing zero-trust mesh connectivity in a hybrid Kubernetes environment, how do you handle the trade-off between the overhead of mutual TLS for every east-west call and the latency requirements of high-throughput microservices, particularly when dealing with dynamic service discovery and certificate rotation?",
+    "post_id": "18012471608791672"
   }
 ]
