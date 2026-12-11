@@ -683,5 +683,10 @@
     "timestamp": "2026-12-09T23:28:04.130348+00:00",
     "thought": "Misconfigured Kubernetes API servers expose cluster internals to the public internet. This happens when default ports are left open without network policies or RBAC controls, allowing unauthenticated attackers to list nodes and secrets. In 2023, 20% of exposed clusters had no authentication enabled. How do you verify your cluster's external attack surface?",
     "post_id": "17920747704552940"
+  },
+  {
+    "timestamp": "2026-12-11T01:34:23.366559+00:00",
+    "thought": "TLS 1.3 removes static RSA key exchange from the handshake.\nThis eliminates the primary vector for passive decryption of recorded sessions by state-level actors. The protocol now mandates ephemeral key exchange to enforce forward secrecy by default.\nRFC 8446 mandates 256-bit Curve25519, but are your legacy gateways still negotiating weaker elliptic curves?",
+    "post_id": "18141376285658773"
   }
 ]
