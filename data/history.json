@@ -3114,5 +3114,15 @@
     "post_id": "18036901640886028",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-11T19:22:50.175433+00:00",
+    "topic": "LLM jailbreaks vulnerabilities",
+    "caption": "The fragility of LLM safety layers is exposed not by complex code, but by semantic drift. As detailed in research on prompt injection (https://arxiv.org/abs/2307.15043), attackers manipulate context windows to override system prompts, effectively turning the model\u2019s own reasoning against its guardrails. This bypasses static filters by exploiting the model's reliance on conversational flow rather than rigid input validation. How are you architecting your inference pipelines to detect and isolate these contextual manipulations before they execute?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a translucent, geometric neural network structure where one specific node is highlighted in warm amber, indicating a deviation from the cool blue and grey tones of the surrounding lattice. The visual metaphor shows a subtle fracture or misalignment in the data flow path, represented by a jagged, lighter-colored line cutting through the smooth, orderly grid. The background is a clean, off-white space with soft, abstract shadows to create depth without clutter. No text, logos, or human figures are present. The style is modern, editorial, and precise, focusing on the structural integrity of the system rather than abstract cyber aesthetics.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797016956/threads_bot/pkxuoqg7asx0bdmcmtr7.jpg",
+    "post_id": "18196980886413751",
+    "source_url": "",
+    "source_title": ""
   }
 ]
