@@ -3124,5 +3124,15 @@
     "post_id": "18196980886413751",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-12T18:00:32.821804+00:00",
+    "topic": "CERT-In advisories security",
+    "caption": "Microsoft's IIS is under active attack via the 'NemesIIS' flaw, a critical vulnerability that attackers are already weaponizing in the wild. As reported by Google News (https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUc3Q0tUdzQxT2t2NVUtaHZLU3AzbXFFVVRQT1dSZWZKVG1samJJSm1zalA0Z3k2Y2p1bzdiT20taDlNZDlLOFRCMGc4MXhLQmI3WHNVSGhnREl3MXRqeWV2YVNoVDhnTDNsaGhzY0NYOTRrVHVWUGJVRk0xTklweGhhQ0psWW9uNGNIMFp2a190U2sxX2VBOGRhd1p4MXp6eS0zeF9rbw?oc=5), this isn't just a theoretical risk but a live threat vector. Are your IIS servers patched and monitored for these specific exploitation patterns?",
+    "image_prompt": "A minimalist flat-vector illustration of a fragmented server rack, with one specific unit glowing in urgent amber while others remain in cool slate blue. The glowing unit emits subtle, jagged signal waves that distort into sharp, angular shapes, representing active exploitation. The background is a clean, light grey gradient with soft geometric shadows, emphasizing a modern editorial tech aesthetic. No text, no logos, no binary code, no hooded figures, no glowing shields.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797098421/threads_bot/dqzggppluevvi47ep1ga.jpg",
+    "post_id": "18028941605935997",
+    "source_url": "",
+    "source_title": ""
   }
 ]
