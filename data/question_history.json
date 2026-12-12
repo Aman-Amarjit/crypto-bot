@@ -813,5 +813,10 @@
     "timestamp": "2026-12-11T05:48:28.701339+00:00",
     "question": "When implementing zero-trust network access, how do you handle the trade-off between granular, identity-based microsegmentation and the operational overhead of managing thousands of dynamic service-to-service policies in a highly elastic Kubernetes environment?",
     "post_id": "17960165610295111"
+  },
+  {
+    "timestamp": "2026-12-12T05:48:05.105144+00:00",
+    "question": "When implementing zero-trust network access for microservices, how do you balance the latency overhead of continuous mutual TLS handshakes against the operational complexity of rotating short-lived certificates at scale?",
+    "post_id": "18134572571505874"
   }
 ]
