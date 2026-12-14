@@ -823,5 +823,10 @@
     "timestamp": "2026-12-13T04:19:47.200115+00:00",
     "question": "When implementing zero-trust network access for microservices, how do you balance the overhead of mutual TLS with the latency requirements of high-frequency API calls, and what specific mTLS termination strategies are you using to maintain end-to-end encryption without bottlenecking service-to-service communication?",
     "post_id": "18122178533096336"
+  },
+  {
+    "timestamp": "2026-12-14T03:43:58.844168+00:00",
+    "question": "When implementing a zero-trust architecture, how do you balance the runtime overhead of continuous identity verification and mutual TLS against the need for sub-millisecond latency in high-throughput microservice communication patterns?",
+    "post_id": "18133645313312665"
   }
 ]
