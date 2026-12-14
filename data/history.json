@@ -3134,5 +3134,15 @@
     "post_id": "18028941605935997",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-14T18:59:38.527681+00:00",
+    "topic": "Indian startup data breaches",
+    "caption": "The 2018 Paytm incident exposed how internal API vulnerabilities can leak sensitive user data without external SQL injection. As detailed in reports from The Wire (https://thewire.in), the breach stemmed from flaws in Paytm's own infrastructure rather than a third-party compromise. How are you auditing your internal API endpoints for excessive data exposure?",
+    "image_prompt": "Minimalist flat-vector illustration of a fragmented server rack with one glowing red node, surrounded by abstract data packets flowing into an open, unsecured port. Cool blue and slate grey palette with warm orange accents indicating the breach point. Clean lines, no text, no logos, modern editorial style.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797274768/threads_bot/uobyjsvlca1g6lkpiv2o.jpg",
+    "post_id": "18206320423382170",
+    "source_url": "",
+    "source_title": ""
   }
 ]
