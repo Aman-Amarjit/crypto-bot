@@ -828,5 +828,10 @@
     "timestamp": "2026-12-14T03:43:58.844168+00:00",
     "question": "When implementing a zero-trust architecture, how do you balance the runtime overhead of continuous identity verification and mutual TLS against the need for sub-millisecond latency in high-throughput microservice communication patterns?",
     "post_id": "18133645313312665"
+  },
+  {
+    "timestamp": "2026-12-15T10:00:05.852229+00:00",
+    "question": "When implementing zero-trust network segmentation for Kubernetes, how do you balance the operational overhead of managing granular mTLS policies across microservices against the risk of misconfigured NetworkPolicies inadvertently exposing internal APIs to unauthenticated ingress traffic?",
+    "post_id": "18653531512020871"
   }
 ]
