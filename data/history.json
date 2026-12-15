@@ -3144,5 +3144,15 @@
     "post_id": "18206320423382170",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-15T22:56:46.977100+00:00",
+    "topic": "Digital India cybersecurity",
+    "caption": "India's digital infrastructure expansion often outpaces its defensive hardening, leaving critical government portals exposed to legacy protocol weaknesses. A recurring vulnerability in state-level e-governance stacks involves unpatched TLS 1.0 implementations that allow man-in-the-middle interception of citizen data, a gap highlighted in recent CERT-In advisories (https://www.cert-in.org.in). How are you validating the cipher suite enforcement on your public-facing Indian government APIs?",
+    "image_prompt": "Minimalist flat-vector illustration of a fragmented digital map of India, where specific nodes are highlighted with warm amber warning pulses. The background features subtle, abstract geometric patterns representing data flow, using a palette of deep indigo, soft white, and alert orange. Clean lines, modern editorial style, no text, no logos, no shields, no binary code.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797375395/threads_bot/eg5jgtivqghycvvr0zwn.jpg",
+    "post_id": "18124278959471188",
+    "source_url": "",
+    "source_title": ""
   }
 ]
