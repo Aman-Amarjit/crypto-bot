@@ -838,5 +838,10 @@
     "timestamp": "2026-12-16T05:53:42.434647+00:00",
     "question": "When implementing zero-trust architecture, how do you handle the balance between fine-grained microsegmentation and the operational overhead of managing thousands of distinct service identities in a dynamic Kubernetes cluster?",
     "post_id": "18499187140128638"
+  },
+  {
+    "timestamp": "2026-12-16T21:00:03.128732+00:00",
+    "question": "When implementing short-lived, workload-identity-based service tokens within a microservices architecture, how do you handle the race condition between token expiration and the high-latency window required to fetch a new credential from a centralized identity provider without inadvertently exposing stale or invalidated secrets during the refresh cycle?",
+    "post_id": "18131032726912175"
   }
 ]
