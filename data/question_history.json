@@ -833,5 +833,10 @@
     "timestamp": "2026-12-15T10:00:05.852229+00:00",
     "question": "When implementing zero-trust network segmentation for Kubernetes, how do you balance the operational overhead of managing granular mTLS policies across microservices against the risk of misconfigured NetworkPolicies inadvertently exposing internal APIs to unauthenticated ingress traffic?",
     "post_id": "18653531512020871"
+  },
+  {
+    "timestamp": "2026-12-16T05:53:42.434647+00:00",
+    "question": "When implementing zero-trust architecture, how do you handle the balance between fine-grained microsegmentation and the operational overhead of managing thousands of distinct service identities in a dynamic Kubernetes cluster?",
+    "post_id": "18499187140128638"
   }
 ]
