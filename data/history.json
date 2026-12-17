@@ -3164,5 +3164,15 @@
     "post_id": "18123563657044353",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-17T19:42:45.525054+00:00",
+    "topic": "data breaches security leaks",
+    "caption": "Heartbleed remains a stark reminder that a single missing bounds check in OpenSSL\u2019s TLS heartbeat extension can expose up to 64KB of server memory, leaking private keys and session cookies. As documented by Wired (https://www.wired.com/story/heartbleed-openssl-vulnerability/), this flaw allowed attackers to silently siphon sensitive data without triggering standard intrusion alerts. How are you currently validating memory safety in your cryptographic libraries to prevent similar silent leaks?",
+    "image_prompt": "Minimalist flat-vector illustration of a digital heartbeat monitor line that fractures into scattered, translucent data packets. The background is a deep charcoal gradient, with the monitor line in a soft, pulsing coral red. The fractured segments drift outward like dust, representing memory leakage. Clean, modern editorial style, no text, no logos, high contrast, abstract technology concept art.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797536552/threads_bot/dshoebnoslhcxvtnlnat.jpg",
+    "post_id": "18134674888875897",
+    "source_url": "",
+    "source_title": ""
   }
 ]
