@@ -843,5 +843,10 @@
     "timestamp": "2026-12-16T21:00:03.128732+00:00",
     "question": "When implementing short-lived, workload-identity-based service tokens within a microservices architecture, how do you handle the race condition between token expiration and the high-latency window required to fetch a new credential from a centralized identity provider without inadvertently exposing stale or invalidated secrets during the refresh cycle?",
     "post_id": "18131032726912175"
+  },
+  {
+    "timestamp": "2026-12-17T17:53:44.870304+00:00",
+    "question": "When implementing zero-trust architecture for Kubernetes, how do you reconcile the performance overhead of short-lived mTLS certificates issued by SPIFFE/SPIRE with the strict latency requirements of high-throughput microservice communication, and what specific observability metrics do you track to detect certificate rotation failures before they cause cascading service outages?",
+    "post_id": "17955396480056166"
   }
 ]
