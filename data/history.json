@@ -3154,5 +3154,15 @@
     "post_id": "18124278959471188",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-17T09:40:48.755116+00:00",
+    "topic": "RBI SEBI tech security regulations",
+    "caption": "India's RBI and SEBI regulations now mandate strict isolation for critical financial infrastructure, a direct response to systemic risks like the 2014 Heartbleed vulnerability. That OpenSSL flaw allowed attackers to siphon 128 bytes of memory per request, exposing private keys and session tokens across banking systems. As detailed by The Hacker News (https://thehackernews.com/2014/04/heartbleed-bug-in-openssl-leaks.html), how are you validating memory safety in your legacy payment gateways?",
+    "image_prompt": "Minimalist flat-vector illustration of a fragmented digital ledger splitting into two distinct secure zones, representing regulatory separation. Use a palette of deep indigo, slate grey, and subtle amber accents to signify financial stability and alert. Avoid glowing shields, padlocks, or binary code. Focus on clean geometric shapes and abstract data flow lines that terminate at secure boundaries, conveying structural integrity and compliance without clich\u00e9d cybersecurity symbols.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797500436/threads_bot/sbso9vytiarfiqs8fzwk.jpg",
+    "post_id": "18123563657044353",
+    "source_url": "",
+    "source_title": ""
   }
 ]
