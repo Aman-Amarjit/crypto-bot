@@ -46235,3 +46235,170 @@ Comments Auto-Reply Routine Completed. Published 0 replies.
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-17T21:37:08.087840+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-18T09:28:04.789291+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'government cyber regulations'
+Requesting content generation for topic: 'government cyber regulations'...
+Fetching latest news headlines from Google News for query: 'government cyber regulations (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMi0AdBVV95cUxOUTgzT3VXR1pOaGxaaWJaUkJaTUFhSTV6MmZmT0I1VUpPNXRUblJQSmdhNmljeTlHODhZbWxJV1J1eGVBVER5T1pYdEp4blBub1pfRHlfWXM2bWNCWFIyVnF1MWF6MWZhUjUyQVNjREN1aUYxRExlSEVqaXY1a3hqOFZYeDRzUURlVE83SUR4cnRCWEh1MXY0N1VXbzdhUDVRVVhHbW43QjVDRzJEdDQ0YUlqbkh3SmpsQWM2UWlKNGcwemRpNTUtYllIWU9WSkhBamVKNVljMDBqaWpnZ2dzTXFwMlV5VVlGZE42MnNRaTFPUVR5V04xR2RGcHozUVBDSURaM1dlaGJUSzN2MHRuZ29Qc28xSUZqZVFYOE9aQU1CY2tqQ2dpemhRU0MwTFd4UGd4d3c4Sm9KTHhrQWJyWEN5TWU5X0E1cVd0MWxYd1RqbjcxMFpMYnRsV0xLZGVvZmlKb25sLVpfa2U0ZkpkY1FETXg0OTFGZnhidTV0d0NDZHNhZVVrQWxMNUxIaWt0bWdKMlVKXzJpZGNiY3Zub3kxZFpvUWRPbi1adE5OOUEtWFBTZjRfQ1R2YUh0dkQ4TDF4OEdlZUhILWJLOURvUDdLb2tXZHR0T0lfdFhZRmpGeWRmSUhneTZJOUZ4OW9ncHFRblpuR2hMQVVMYW5EY3JlVHg2eXBDcnhuMWJxWVpXNzdvd2dhQXhlZ3JubVFaWWVnZUVRS3RIOEJSdWphdnR1X3A3OVkyNnl0ek51V0hqRHk3al9haE9iYjV2SDBHckdKbm9qNUZBNUIyMzhQWnotYVJNNEgyMVR4b19rSjlYYlJ4bFd2anZBaHlYYlRaZGpTTFRtYWFBMnU1QlVNZ1NuVG9Ra2RYYTFDX0taQzhQQWtpMXpWTDRiRTdXR0tMTUtTV2JaZTE3aGUwUVZJMzZTSXFSUW00cFNYZzhfcGhYTGNwcXpyeTZ2ZHZFaG5kZXViZGJpekJ0QWlKejBtaG83Vlp2WHFqVmJkcDRmWmF5S3VBYmNORWJyMXdUaG9XYnJwUXphTVVUbTViTUp5Y2hQbndhUUlEVlRGU0RHV0dmemdRRGFzSzBQeTR5Y0wyX2lVaEVSQ2VHMkRLVEJVTUlyUTlvcVdqdzVHNFkyNldCQXlmTnRTd0U2RVM4cWVCbWlndDE4Wmw2V2sxUnR1SWtoMnl1OTlJMmZ0R3ItV01mbXpqOXFObXpjUUNZODE1UW96VlF1VjUtb0w0MjRnQ2s1OXVobGZ6UVEwMFo2V1FIUERpT0VoOFRSQy1JOUhJ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk1TZ3NNenBCQnFESUo1TC1yQXhPWDdlZTNZSDl0aTRQdHFjOEhhdktPWDZ2Tm96ZjZfSS15LVRIVUdGb0lJWGw1VmhJd2ZmNzdPSHZYb1luSWEydzBzVko3RG5XVEhtbkVINkVtLS12MEVBYmVHMWtoRktBd252dTZwc3dJSjRGWmpHVHA5UFU1MnVlZnNsY294NEdCSnBSazR2a1c1RWdqMnkwcWpQTXJSN2x6UQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVlmZU4zWXJQdnFnNlBreS13TWVwcm1jQVR3UzNfQUZjZ05HOHhHa090bzczdjZSOWhOaFpkc2Fjc3RQTnNQLUZnZFlVSU1VMHk4MFVLSUFIcnQ1U09ENjY4TDNlQnNKLW9LMTBiNE1zRFVKcmhvOWFWdXN2MnMtSXFSbnQxcjdicUpVLTUzOHJWdGtoYUZpa0JqdkFiRDdfMW1RZHA5ZW5LZk9QMUt1VHFNbU9KZzQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWp2LU5TZ0poRUhKaEdBV3YySWMyRmZKd3NkN2FlVnFnNk94azdVaXNmeVhUVUxGeXFCanZQYVBYVUxUV1FZaC1ESmRiRFhBZ0VxaXlZY0pWcGxrY1lodW9mNmQ4RDRZbF9DbmE3UGpRNndRV0tkU2EtakFJMjVvOUVHX01TTGlmSzZXSV9zSWVjcVhOSnVVbEIxVmItUlBz?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMic0FVX3lxTE4tTWNYbEZJTFFxcTZIZk1CWmlHNHpxRUN1dEN5M2JpdlF0WU9hdThsaWxIMlJ6SkEtMGc1bjh1SnhIczZPN2xPTFZ3blF2X1hPaDRrbE9IUDh1bUwtcDFCT0drQlBwWlpNdTdPQWx6TDdrME0?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMi0AdBVV95cUxOUTgzT3VXR1pOaGxaaWJaUkJaTUFhSTV6MmZmT0I1VUpPNXRUblJQSmdhNmljeTlHODhZbWxJV1J1eGVBVER5T1pYdEp4blBub1pfRHlfWXM2bWNCWFIyVnF1MWF6MWZhUjUyQVNjREN1aUYxRExlSEVqaXY1a3hqOFZYeDRzUURlVE83SUR4cnRCWEh1MXY0N1VXbzdhUDVRVVhHbW43QjVDRzJEdDQ0YUlqbkh3SmpsQWM2UWlKNGcwemRpNTUtYllIWU9WSkhBamVKNVljMDBqaWpnZ2dzTXFwMlV5VVlGZE42MnNRaTFPUVR5V04xR2RGcHozUVBDSURaM1dlaGJUSzN2MHRuZ29Qc28xSUZqZVFYOE9aQU1CY2tqQ2dpemhRU0MwTFd4UGd4d3c4Sm9KTHhrQWJyWEN5TWU5X0E1cVd0MWxYd1RqbjcxMFpMYnRsV0xLZGVvZmlKb25sLVpfa2U0ZkpkY1FETXg0OTFGZnhidTV0d0NDZHNhZVVrQWxMNUxIaWt0bWdKMlVKXzJpZGNiY3Zub3kxZFpvUWRPbi1adE5OOUEtWFBTZjRfQ1R2YUh0dkQ4TDF4OEdlZUhILWJLOURvUDdLb2tXZHR0T0lfdFhZRmpGeWRmSUhneTZJOUZ4OW9ncHFRblpuR2hMQVVMYW5EY3JlVHg2eXBDcnhuMWJxWVpXNzdvd2dhQXhlZ3JubVFaWWVnZUVRS3RIOEJSdWphdnR1X3A3OVkyNnl0ek51V0hqRHk3al9haE9iYjV2SDBHckdKbm9qNUZBNUIyMzhQWnotYVJNNEgyMVR4b19rSjlYYlJ4bFd2anZBaHlYYlRaZGpTTFRtYWFBMnU1QlVNZ1NuVG9Ra2RYYTFDX0taQzhQQWtpMXpWTDRiRTdXR0tMTUtTV2JaZTE3aGUwUVZJMzZTSXFSUW00cFNYZzhfcGhYTGNwcXpyeTZ2ZHZFaG5kZXViZGJpekJ0QWlKejBtaG83Vlp2WHFqVmJkcDRmWmF5S3VBYmNORWJyMXdUaG9XYnJwUXphTVVUbTViTUp5Y2hQbndhUUlEVlRGU0RHV0dmemdRRGFzSzBQeTR5Y0wyX2lVaEVSQ2VHMkRLVEJVTUlyUTlvcVdqdzVHNFkyNldCQXlmTnRTd0U2RVM4cWVCbWlndDE4Wmw2V2sxUnR1SWtoMnl1OTlJMmZ0R3ItV01mbXpqOXFObXpjUUNZODE1UW96VlF1VjUtb0w0MjRnQ2s1OXVobGZ6UVEwMFo2V1FIUERpT0VoOFRSQy1JOUhJ?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The friction between sovereign AI models and state-mandated identity verification is becoming a critical bottleneck for enterprise adoption. As outlined in the Claude Help Center (https://news.google.com/rss/articles/CBMi0AdBVV95cUxOUTgzT3VXR1pOaGxaaWJaUkJaTUFhSTV6MmZmT0I1VUpPNXRUblJQSmdhNmljeTlHODhZbWxJV1J1eGVBVER5T1pYdEp4blBub1pfRHlfWXM2bWNCWFIyVnF1MWF6MWZhUjUyQVNjREN1aUYxRExlSEVqaXY1a3hqOFZYeDRzUURlVE83SUR4cnRCWEh1MXY0N1VXbzdhUDVRVVhHbW43QjVDRzJEdDQ0YUlqbkh3SmpsQWM2UWlKNGcwemRpNTUtYllIWU9WSkhBamVKNVljMDBqaWpnZ2dzTXFwMlV5VVlGZE42MnNRaTFPUVR5V04xR2RGcHozUVBDSURaM1dlaGJUSzN2MHRuZ29Qc28xSUZqZVFYOE9aQU1CY2tqQ2dpemhRU0MwTFd4UGd4d3c4Sm9KTHhrQWJyWEN5TWU5X0E1cVd0MWxYd1RqbjcxMFpMYnRsV0xLZGVvZmlKb25sLVpfa2U0ZkpkY1FETXg0OTFGZnhidTV0d0NDZHNhZVVrQWxMNUxIaWt0bWdKMlVKXzJpZGNiY3Zub3kxZFpvUWRPbi1adE5OOUEtWFBTZjRfQ1R2YUh0dkQ4TDF4OEdlZUhILWJLOURvUDdLb2tXZHR0T0lfdFhZRmpGeWRmSUhneTZJOUZ4OW9ncHFRblpuR2hMQVVMYW5EY3JlVHg2eXBDcnhuMWJxWVpXNzdvd2dhQXhlZ3JubVFaWWVnZUVRS3RIOEJSdWphdnR1X3A3OVkyNnl0ek51V0hqRHk3al9haE9iYjV2SDBHckdKbm9qNUZBNUIyMzhQWnotYVJNNEgyMVR4b19rSjlYYlJ4bFd2anZBaHlYYlRaZGpTTFRtYWFBMnU1QlVNZ1NuVG9Ra2RYYTFDX0taQzhQQWtpMXpWTDRiRTdXR0tMTUtTV2JaZTE3aGUwUVZJMzZTSXFSUW00cFNYZzhfcGhYTGNwcXpyeTZ2ZHZFaG5kZXViZGJpekJ0QWlKejBtaG83Vlp2WHFqVmJkcDRmWmF5S3VBYmNORWJyMXdUaG9XYnJwUXphTVVUbTViTUp5Y2hQbndhUUlEVlRGU0RHV0dmemdRRGFzSzBQeTR5Y0wyX2lVaEVSQ2VHMkRLVEJVTUlyUTlvcVdqdzVHNFkyNldCQXlmTnRTd0U2RVM4cWVCbWlndDE4Wmw2V2sxUnR1SWtoMnl1OTlJMmZ0R3ItV01mbXpqOXFObXpjUUNZODE1UW96VlF1VjUtb0w0MjRnQ2s1OXVobGZ6UVEwMFo2V1FIUERpT0VoOFRSQy1JOUhJ?oc=5), how are you architecting your compliance pipelines to handle dynamic government verification requirements without sacrificing model latency?
+  - Image Prompt: A minimalist flat-vector illustration depicting a digital handshake between a human silhouette and a geometric AI node, connected by a secure, translucent data channel. The background features a subtle, abstract grid representing regulatory frameworks in muted slate and warm amber tones. The style is clean, modern editorial concept art with soft gradients and no text, focusing on the intersection of identity verification and artificial intelligence.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20digital%20handshake%20between%20a%20human%20silhouette%20and%20a%20geometric%20AI%20node%2C%20connected%20by%20a%20secure%2C%20translucent%20data%20channel.%20The%20background%20features%20a%20subtle%2C%20abstract%20grid%20representing%20regulatory%20frameworks%20in%20muted%20slate%20and%20warm%20amber%20tones.%20The%20style%20is%20clean%2C%20modern%20editorial%20concept%20art%20with%20soft%20gradients%20and%20no%20text%2C%20focusing%20on%20the%20intersection%20of%20identity%20verification%20and%20artificial%20intelligence.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2 for model 'flux' failed: 503 Server Error: Service Unavailable for url: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20digital%20handshake%20between%20a%20human%20silhouette%20and%20a%20geometric%20AI%20node%2C%20connected%20by%20a%20secure%2C%20translucent%20data%20channel.%20The%20background%20features%20a%20subtle%2C%20abstract%20grid%20representing%20regulatory%20frameworks%20in%20muted%20slate%20and%20warm%20amber%20tones.%20The%20style%20is%20clean%2C%20modern%20editorial%20concept%20art%20with%20soft%20gradients%20and%20no%20text%2C%20focusing%20on%20the%20intersection%20of%20identity%20verification%20and%20artificial%20intelligence.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Retrying in 5s...
+Attempt 2/2: Model 'flux' queue full (402).
+Model 'flux' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'turbo'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20digital%20handshake%20between%20a%20human%20silhouette%20and%20a%20geometric%20AI%20node%2C%20connected%20by%20a%20secure%2C%20translucent%20data%20channel.%20The%20background%20features%20a%20subtle%2C%20abstract%20grid%20representing%20regulatory%20frameworks%20in%20muted%20slate%20and%20warm%20amber%20tones.%20The%20style%20is%20clean%2C%20modern%20editorial%20concept%20art%20with%20soft%20gradients%20and%20no%20text%2C%20focusing%20on%20the%20intersection%20of%20identity%20verification%20and%20artificial%20intelligence.?nologo=true&width=1024&height=1024&model=turbo&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'turbo' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'turbo' queue full (402).
+Model 'turbo' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'default'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20digital%20handshake%20between%20a%20human%20silhouette%20and%20a%20geometric%20AI%20node%2C%20connected%20by%20a%20secure%2C%20translucent%20data%20channel.%20The%20background%20features%20a%20subtle%2C%20abstract%20grid%20representing%20regulatory%20frameworks%20in%20muted%20slate%20and%20warm%20amber%20tones.%20The%20style%20is%20clean%2C%20modern%20editorial%20concept%20art%20with%20soft%20gradients%20and%20no%20text%2C%20focusing%20on%20the%20intersection%20of%20identity%20verification%20and%20artificial%20intelligence.?nologo=true&width=1024&height=1024&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'default' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'default' queue full (402).
+Model 'default' queue limits reached. Trying next fallback model...
+
+[ImageGenerator] All Pollinations models failed: All models in the Pollinations chain failed.
+[ImageGenerator] Attempting fallback to Cloudflare Workers AI...
+[Cloudflare] Using configured account ID: 84bcc34d21378ce5ed2097b5831114f3
+[Cloudflare] Generating image using model: @cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Cloudflare Workers AI failed: 410 Client Error: Gone for url: https://api.cloudflare.com/client/v4/accounts/84bcc34d21378ce5ed2097b5831114f3/ai/run/@cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Falling back to Hugging Face FLUX.1-schnell...
+
+[HuggingFace] Attempt 1/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 1/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 20s...
+[HuggingFace] Attempt 2/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 2/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 40s...
+[HuggingFace] Attempt 3/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 3/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 80s...
+[HuggingFace] Attempt 4/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 4/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+Hugging Face fallback also failed after 4 attempts.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 67, in patched_create_connection
+    return _orig_create_connection(address, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 974, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 259, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 245, in _generate_huggingface
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 170, in run_post
+    image_bytes = generator.generate_image(image_prompt)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 106, in generate_image
+    return self._generate_huggingface(prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 278, in _generate_huggingface
+    raise RuntimeError(
+RuntimeError: Hugging Face fallback also failed after 4 attempts.
