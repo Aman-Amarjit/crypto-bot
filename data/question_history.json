@@ -848,5 +848,10 @@
     "timestamp": "2026-12-17T17:53:44.870304+00:00",
     "question": "When implementing zero-trust architecture for Kubernetes, how do you reconcile the performance overhead of short-lived mTLS certificates issued by SPIFFE/SPIRE with the strict latency requirements of high-throughput microservice communication, and what specific observability metrics do you track to detect certificate rotation failures before they cause cascading service outages?",
     "post_id": "17955396480056166"
+  },
+  {
+    "timestamp": "2026-12-18T17:40:45.701088+00:00",
+    "question": "How are you mitigating the risk of supply-chain attacks in your CI/CD pipelines, specifically regarding the integrity of third-party container images and the enforcement of signed artifacts before deployment to production clusters?",
+    "post_id": "18106504418421365"
   }
 ]
