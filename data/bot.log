@@ -46402,3 +46402,25 @@ Traceback (most recent call last):
   File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 278, in _generate_huggingface
     raise RuntimeError(
 RuntimeError: Hugging Face fallback also failed after 4 attempts.
+[2026-12-18T10:00:39.750439] Organic check scheduled. Delaying startup for 440s (max 15 mins)...
+============================================================
+Threads Comment-Reply Runner Execution Started: 2026-12-18T10:07:59.750639+00:00 UTC
+============================================================
+============================================================
+Starting Comments Auto-Reply Routine...
+============================================================
+Logged in as: @amanamarjit8
+Successful organic replies in the last 24 hours: 0/20
+Retrieved 5 latest threads for scanning.
+[1/5] Checking conversation for thread ID: 18134674888875897...
+[2/5] Checking conversation for thread ID: 17955396480056166...
+[3/5] Checking conversation for thread ID: 18123563657044353...
+[4/5] Checking conversation for thread ID: 18131032726912175...
+[5/5] Checking conversation for thread ID: 18499187140128638...
+============================================================
+Comments Auto-Reply Routine Completed. Published 0 replies.
+============================================================
+============================================================
+Comment-Reply Execution Completed Successfully!
+Timestamp: 2026-12-18T10:08:01.705863+00:00 UTC
+============================================================
