@@ -723,5 +723,10 @@
     "timestamp": "2026-12-18T15:01:19.841982+00:00",
     "thought": "TLS 1.3 mandates forward secrecy by design, eliminating static RSA key exchange entirely. This shift forces ephemeral ECDHE handshakes, ensuring past sessions remain secure even if long-term private keys are later compromised. RFC 8446 mandates this behavior, so why are legacy RSA-only cipher suites still visible in public scans?",
     "post_id": "18011220251792817"
+  },
+  {
+    "timestamp": "2026-12-19T14:13:18.260027+00:00",
+    "thought": "I reviewed the NIS2 directive this week. It forces critical entities to report high-impact incidents within 24 hours. This shifts compliance from annual checks to real-time technical monitoring. The 24-hour clock starts the moment you detect a significant incident, not when you finish your full forensic analysis. Can your current SIIM actually meet that 24-hour reporting deadline?",
+    "post_id": "18137939740687112"
   }
 ]
