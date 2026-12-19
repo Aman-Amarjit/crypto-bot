@@ -46725,3 +46725,38 @@ Daily Question Posted Successfully!
 Post ID: 17999354706021950
 Timestamp: 2026-12-19T16:57:43.063473+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-19T19:04:55.513807+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'dark web leaks'
+Requesting content generation for topic: 'dark web leaks'...
+Fetching latest news headlines from Google News for query: 'dark web leaks (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3pqZEFVSG53endEMGs2QnkwbmNOVXBUTzNZczZnN185Z1VqdktOU2tkMzhNVkswUEc4YjlJVFQxUktpVHZzV3h4MXVLYWx3Q0F0S0hOYUVsN21CVnU0aU52YUhFZG9HOG94LVp6WDhEMU1yOC1fTTZiWVBZUHVERTNDalN3Q0NTTWx1YzI3V0lZWUN2SEVIc0tZalc4b3RHRTRLTUg1ZUR5RFlCX1ZPUg?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMitwFBVV95cUxQemFEY1NrODctWWUwaEQyM01wR3IwYVBvUVlHdldrSEdIZEQxZ19QV3RlT1czYjRELVoweTB1c1FHUk5fM05HOGJFdlJDVlNxWXlReFd6ZXNadk9fUjNxeUU0YW51NmhyQnBpdjdwZkh3VzV0QnlaN0prcXRaRW9oVGRHNm0wUUoyZWxRQmtrZVY5NWpUdVVTYnJRQV9BekJ3MUdvRDZqVWNway14RFVrbkEyRF9JSEU?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUN6VzA2YTFDcWtHOUF0cGt1QTZoem1IZHRvb3lFdER4LUYzdkJiX1BFcDM2eVlPMzV4YmxJcUFmNjMtenpEM2J2TUprQ2l2OG5hMzF3TjhfUDlpLUhPMlZUN2wxTS00dGsxZUg4S1NzWTF2am9xd2hPOGQ1cjhRVTBHaTBYbHdjb0RQSDUzN25YWFJGSzY0OXM4UnBqQ1pi?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE40WXI0NVZHbmtEMDc3dGxDeGlaTGU2UVI5VUh6RG1qcXFTOWZ5Y2hSMXFqZWV5MVJZYmhaSFRmNWdwSVVvd1Z1bElWOXRWSzB6R0gyc2dfMnVLV2toQU40VG9nUDdFUjhzNDFHakVUQm1fSVFwV0hDakJnMEVsREE?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMic0FVX3lxTE9HN2R6b0E3NDZwSDRnWFFGOUllZVRlYmk1US1CYXlDUjBucDl1RWJOU0hHZ0piT2VOQlFfbFViMWdYNjY2LXdqc0tYalhUZTBvd1prZkNSWWs2WlB1MkFXQkZ0ZTN4R05KLXR4c1A2b0xYR28?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3pqZEFVSG53endEMGs2QnkwbmNOVXBUTzNZczZnN185Z1VqdktOU2tkMzhNVkswUEc4YjlJVFQxUktpVHZzV3h4MXVLYWx3Q0F0S0hOYUVsN21CVnU0aU52YUhFZG9HOG94LVp6WDhEMU1yOC1fTTZiWVBZUHVERTNDalN3Q0NTTWx1YzI3V0lZWUN2SEVIc0tZalc4b3RHRTRLTUg1ZUR5RFlCX1ZPUg?oc=5
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+"Groq response JSON missing 'caption' or 'image_prompt' keys. Got: {'caption': 'A subtle side-channel vulnerability in 1Password could inadvertently expose vault secrets to any website you visit, a risk highlighted by recent reporting (https://news.google.com/articles/CBMisAFPVV95cUxQT3fqZEFVSG53endEMKg2QnkwbmNOVXPTO3Ys6g5_9gUqjKNSMkD38MVK0PG8Y9ITP1RkiVtsWxx1uKxalwCA0KHNaEl7mBUu4iNvYxHEd0G8ox-ZzX8D1Mr8-_M6bYPYPUY3CjSwCCSMluYc27WIIYCVHEHSkYJw8otGE3KMh5eDyFXB_VOR). If timing or memory access patterns leak sensitive data to third-party scripts, how are you isolating credential storage from web context?', 'image_hint': 'minimalist flat vector illustration, abstract concept of a secure digital vault with a subtle, invisible crack or leak, soft cool blue and warm orange palette, clean geometric shapes, no text, no logos, no glowing shields, no binary code, no hacker, no neon green terminal, modern editorial style'}"
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 156, in run_post
+    content = groq.generate_content(topic)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 197, in generate_content
+    raise KeyError(
+KeyError: "Groq response JSON missing 'caption' or 'image_prompt' keys. Got: {'caption': 'A subtle side-channel vulnerability in 1Password could inadvertently expose vault secrets to any website you visit, a risk highlighted by recent reporting (https://news.google.com/articles/CBMisAFPVV95cUxQT3fqZEFVSG53endEMKg2QnkwbmNOVXPTO3Ys6g5_9gUqjKNSMkD38MVK0PG8Y9ITP1RkiVtsWxx1uKxalwCA0KHNaEl7mBUu4iNvYxHEd0G8ox-ZzX8D1Mr8-_M6bYPYPUY3CjSwCCSMluYc27WIIYCVHEHSkYJw8otGE3KMh5eDyFXB_VOR). If timing or memory access patterns leak sensitive data to third-party scripts, how are you isolating credential storage from web context?', 'image_hint': 'minimalist flat vector illustration, abstract concept of a secure digital vault with a subtle, invisible crack or leak, soft cool blue and warm orange palette, clean geometric shapes, no text, no logos, no glowing shields, no binary code, no hacker, no neon green terminal, modern editorial style'}"
