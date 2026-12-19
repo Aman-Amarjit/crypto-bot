@@ -46760,3 +46760,25 @@ Traceback (most recent call last):
   File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 197, in generate_content
     raise KeyError(
 KeyError: "Groq response JSON missing 'caption' or 'image_prompt' keys. Got: {'caption': 'A subtle side-channel vulnerability in 1Password could inadvertently expose vault secrets to any website you visit, a risk highlighted by recent reporting (https://news.google.com/articles/CBMisAFPVV95cUxQT3fqZEFVSG53endEMKg2QnkwbmNOVXPTO3Ys6g5_9gUqjKNSMkD38MVK0PG8Y9ITP1RkiVtsWxx1uKxalwCA0KHNaEl7mBUu4iNvYxHEd0G8ox-ZzX8D1Mr8-_M6bYPYPUY3CjSwCCSMluYc27WIIYCVHEHSkYJw8otGE3KMh5eDyFXB_VOR). If timing or memory access patterns leak sensitive data to third-party scripts, how are you isolating credential storage from web context?', 'image_hint': 'minimalist flat vector illustration, abstract concept of a secure digital vault with a subtle, invisible crack or leak, soft cool blue and warm orange palette, clean geometric shapes, no text, no logos, no glowing shields, no binary code, no hacker, no neon green terminal, modern editorial style'}"
+[2026-12-19T19:16:20.768186] Organic check scheduled. Delaying startup for 691s (max 15 mins)...
+============================================================
+Threads Comment-Reply Runner Execution Started: 2026-12-19T19:27:51.768369+00:00 UTC
+============================================================
+============================================================
+Starting Comments Auto-Reply Routine...
+============================================================
+Logged in as: @amanamarjit8
+Successful organic replies in the last 24 hours: 0/20
+Retrieved 5 latest threads for scanning.
+[1/5] Checking conversation for thread ID: 17999354706021950...
+[2/5] Checking conversation for thread ID: 18213641938375228...
+[3/5] Checking conversation for thread ID: 18084153062415041...
+[4/5] Checking conversation for thread ID: 18106504418421365...
+[5/5] Checking conversation for thread ID: 18134674888875897...
+============================================================
+Comments Auto-Reply Routine Completed. Published 0 replies.
+============================================================
+============================================================
+Comment-Reply Execution Completed Successfully!
+Timestamp: 2026-12-19T19:27:52.981479+00:00 UTC
+============================================================
