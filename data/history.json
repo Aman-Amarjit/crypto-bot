@@ -3184,5 +3184,15 @@
     "post_id": "18084153062415041",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-19T09:04:30.900205+00:00",
+    "topic": "hacking incidents",
+    "caption": "The sheer scale of this exposure is staggering, with nearly 390,000 employee records compromised in a single Deloitte incident. As reported by Google News (https://news.google.com/rss/articles/CBMisgFBVV95cUxQX2JnWFdnZ2c4TVRzOHZtbzVHZHpHYk9zM2pDUU5CS3FhUzZVbUZSMWZ6eGhzNG1sWE1DZ2xzUmMtZmU3bUN3WmtKUXVYMzdMZUdiNXp4ZVozX05LeUxSb3JvYkU1cHcxdXp0QVdKVDJlZkpVNW92SXh2eEpROW9KVWVGUmhPazJqVVB0TmdkODhoYjVxWVFPZ0xCc3RDUHpoRDNtMVRHSFA5M1BkRUNqbmZn0gG3AUFVX3lxTE1lRlhadGpyUElocHRheTVrUzhoTjhRMm1MNExRV0R3RVZ3eFV3TnJxLUhBTXI1UG8xRW41TGN2N24ycEprUGd0QXgzMlVGdG5XUUN3NEk3WDdaUXdBYU1tZmc5UWVNUTJKbXFzVGdweTVoUGxZN3YwS1QzZnNKT2tLdXJnVmJNS1kxd2RSMm85aEJoZjN1VmVOV0JRZjYxVlByWllDLWlWdWRHVlpWLWxyR2IySjgwVQ?oc=5), this highlights how critical internal data silos remain vulnerable despite external hardening. How are you segmenting access to HR and payroll databases to prevent such lateral movement?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a massive, translucent glass cube shattering into geometric shards, revealing a dense, intricate network of human silhouettes inside. The color palette uses cool corporate blues and stark white, with subtle warm amber highlights on the broken edges to signify exposure. The background is a clean, light gray gradient, emphasizing the structural integrity failure of the data container. No text, no logos, no binary code, no shields, no padlocks. Focus on the concept of internal containment failure and the visibility of individual data points.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797671059/threads_bot/yboil5utk8tr9dbx3nyg.jpg",
+    "post_id": "18213641938375228",
+    "source_url": "",
+    "source_title": ""
   }
 ]
