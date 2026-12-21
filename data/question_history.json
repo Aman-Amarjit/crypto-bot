@@ -863,5 +863,10 @@
     "timestamp": "2026-12-20T17:15:10.589606+00:00",
     "question": "When implementing zero-trust network access for Kubernetes workloads, how are you handling the trade-off between short-lived service mesh certificates and the operational overhead of frequent mTLS handshakes during high-traffic peak loads?",
     "post_id": "17950865898371863"
+  },
+  {
+    "timestamp": "2026-12-21T21:01:08.479419+00:00",
+    "question": "When implementing zero-trust network access for containerized microservices, how do you balance the overhead of continuous mutual TLS mTLS workload identity verification against the need for low-latency service-to-service communication, specifically regarding the management of short-lived certificate rotation in high-throughput environments?",
+    "post_id": "17992483586881279"
   }
 ]
