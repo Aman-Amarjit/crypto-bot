@@ -46964,3 +46964,170 @@ Comments Auto-Reply Routine Completed. Published 0 replies.
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-20T20:43:53.380665+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-21T10:25:13.485328+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'cyber warfare'
+Requesting content generation for topic: 'cyber warfare'...
+Fetching latest news headlines from Google News for query: 'cyber warfare (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMif0FVX3lxTFAwTU5jclctY1E2Y0t3S3VFaVhvUl82ZU1VT1dxLWJYenJ1b3JhZ3FpcnlkUzByYWtYX05jamstakNBYzhuOVJISDZkM3lROEp6b0FMTHZnRG4wcGxmMHlSY01ucTB6WnIzYjRjanZvTUtMZUo3OEdrUzJuSGY1dE0?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkxlTWRaTkJici1CWUlqaXlWc3dlQm9WMGtPbGlYc01sZ205VUE0Z0VwU2p5MkpkeGl0N2NoRk9IQlBPbXVnSFRZX0FzdWgxNmZXZFE5U0NRQXNiYkh0RFVKS0RMakthWWNPSjY0NXlaR0Y4UXJnSnhRcGd6QlFfNG4zQU5nalVYV3hIU0RrY2hjZG0zcXg0TEFDSG1lNVlxbFRJ?oc=5
+Failed to decode URL: None
+Successfully retrieved 2 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMif0FVX3lxTFAwTU5jclctY1E2Y0t3S3VFaVhvUl82ZU1VT1dxLWJYenJ1b3JhZ3FpcnlkUzByYWtYX05jamstakNBYzhuOVJISDZkM3lROEp6b0FMTHZnRG4wcGxmMHlSY01ucTB6WnIzYjRjanZvTUtMZUo3OEdrUzJuSGY1dE0?oc=5
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1563. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1563. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+  [FactChecker] Running fact-check on attempt 3...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The FBI just dismantled a North Korean front that masqueraded as a legitimate blockchain firm to launder proceeds from the $6.3 billion Binance heist. As detailed by Google News (https://news.google.com/rss/articles/CBMif0FVX3lxTFAwTU5jclctY1E2Y0t3S3VFaVhvUl82ZU1VT1dxLWJYenJ1b3JhZ3FpcnlkUzByYWtYX05jamstakNBYzhuOVJISDZkM3lROEp6b0FMTHZnRG4wcGxmMHlSY01ucTB6WnIzYjRjanZvTUtMZUo3OEdrUzJuSGY1dE0?oc=5), this operation highlights how state actors are weaponizing DeFi infrastructure to obscure massive capital flows. How are you currently tracing cross-chain transactions to detect similar laundering patterns?
+  - Image Prompt: A minimalist flat-vector illustration depicting a fractured digital bridge connecting two abstract geometric islands, symbolizing a broken trust layer in a decentralized network. The left side features cool, stable blue tones representing institutional security, while the right side uses jagged, warm amber and red accents indicating illicit flow and instability. A subtle, translucent overlay of a blockchain ledger is visible beneath the bridge, with one specific block highlighted in a pulsing orange hue to signify the compromised transaction. The background is a clean, off-white canvas with soft, diffuse lighting, avoiding any dark cyberpunk aesthetics or glowing effects. The composition is balanced and editorial, focusing on the structural integrity of the connection rather than human figures or generic security icons.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20fractured%20digital%20bridge%20connecting%20two%20abstract%20geometric%20islands%2C%20symbolizing%20a%20broken%20trust%20layer%20in%20a%20decentralized%20network.%20The%20left%20side%20features%20cool%2C%20stable%20blue%20tones%20representing%20institutional%20security%2C%20while%20the%20right%20side%20uses%20jagged%2C%20warm%20amber%20and%20red%20accents%20indicating%20illicit%20flow%20and%20instability.%20A%20subtle%2C%20translucent%20overlay%20of%20a%20blockchain%20ledger%20is%20visible%20beneath%20the%20bridge%2C%20with%20one%20specific%20block%20highlighted%20in%20a%20pulsing%20orange%20hue%20to%20signify%20the%20compromised%20transaction.%20The%20background%20is%20a%20clean%2C%20off-white%20canvas%20with%20soft%2C%20diffuse%20lighting%2C%20avoiding%20any%20dark%20cyberpunk%20aesthetics%20or%20glowing%20effects.%20The%20composition%20is%20balanced%20and%20editorial%2C%20focusing%20on%20the%20structural%20integrity%20of%20the%20connection%20rather%20than%20human%20figures%20or%20generic%20security%20icons.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2 for model 'flux' failed: 503 Server Error: Service Unavailable for url: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20fractured%20digital%20bridge%20connecting%20two%20abstract%20geometric%20islands%2C%20symbolizing%20a%20broken%20trust%20layer%20in%20a%20decentralized%20network.%20The%20left%20side%20features%20cool%2C%20stable%20blue%20tones%20representing%20institutional%20security%2C%20while%20the%20right%20side%20uses%20jagged%2C%20warm%20amber%20and%20red%20accents%20indicating%20illicit%20flow%20and%20instability.%20A%20subtle%2C%20translucent%20overlay%20of%20a%20blockchain%20ledger%20is%20visible%20beneath%20the%20bridge%2C%20with%20one%20specific%20block%20highlighted%20in%20a%20pulsing%20orange%20hue%20to%20signify%20the%20compromised%20transaction.%20The%20background%20is%20a%20clean%2C%20off-white%20canvas%20with%20soft%2C%20diffuse%20lighting%2C%20avoiding%20any%20dark%20cyberpunk%20aesthetics%20or%20glowing%20effects.%20The%20composition%20is%20balanced%20and%20editorial%2C%20focusing%20on%20the%20structural%20integrity%20of%20the%20connection%20rather%20than%20human%20figures%20or%20generic%20security%20icons.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Retrying in 5s...
+Attempt 2/2: Model 'flux' queue full (402).
+Model 'flux' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'turbo'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20fractured%20digital%20bridge%20connecting%20two%20abstract%20geometric%20islands%2C%20symbolizing%20a%20broken%20trust%20layer%20in%20a%20decentralized%20network.%20The%20left%20side%20features%20cool%2C%20stable%20blue%20tones%20representing%20institutional%20security%2C%20while%20the%20right%20side%20uses%20jagged%2C%20warm%20amber%20and%20red%20accents%20indicating%20illicit%20flow%20and%20instability.%20A%20subtle%2C%20translucent%20overlay%20of%20a%20blockchain%20ledger%20is%20visible%20beneath%20the%20bridge%2C%20with%20one%20specific%20block%20highlighted%20in%20a%20pulsing%20orange%20hue%20to%20signify%20the%20compromised%20transaction.%20The%20background%20is%20a%20clean%2C%20off-white%20canvas%20with%20soft%2C%20diffuse%20lighting%2C%20avoiding%20any%20dark%20cyberpunk%20aesthetics%20or%20glowing%20effects.%20The%20composition%20is%20balanced%20and%20editorial%2C%20focusing%20on%20the%20structural%20integrity%20of%20the%20connection%20rather%20than%20human%20figures%20or%20generic%20security%20icons.?nologo=true&width=1024&height=1024&model=turbo&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'turbo' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'turbo' queue full (402).
+Model 'turbo' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'default'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20depicting%20a%20fractured%20digital%20bridge%20connecting%20two%20abstract%20geometric%20islands%2C%20symbolizing%20a%20broken%20trust%20layer%20in%20a%20decentralized%20network.%20The%20left%20side%20features%20cool%2C%20stable%20blue%20tones%20representing%20institutional%20security%2C%20while%20the%20right%20side%20uses%20jagged%2C%20warm%20amber%20and%20red%20accents%20indicating%20illicit%20flow%20and%20instability.%20A%20subtle%2C%20translucent%20overlay%20of%20a%20blockchain%20ledger%20is%20visible%20beneath%20the%20bridge%2C%20with%20one%20specific%20block%20highlighted%20in%20a%20pulsing%20orange%20hue%20to%20signify%20the%20compromised%20transaction.%20The%20background%20is%20a%20clean%2C%20off-white%20canvas%20with%20soft%2C%20diffuse%20lighting%2C%20avoiding%20any%20dark%20cyberpunk%20aesthetics%20or%20glowing%20effects.%20The%20composition%20is%20balanced%20and%20editorial%2C%20focusing%20on%20the%20structural%20integrity%20of%20the%20connection%20rather%20than%20human%20figures%20or%20generic%20security%20icons.?nologo=true&width=1024&height=1024&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'default' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'default' queue full (402).
+Model 'default' queue limits reached. Trying next fallback model...
+
+[ImageGenerator] All Pollinations models failed: All models in the Pollinations chain failed.
+[ImageGenerator] Attempting fallback to Cloudflare Workers AI...
+[Cloudflare] Using configured account ID: 84bcc34d21378ce5ed2097b5831114f3
+[Cloudflare] Generating image using model: @cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Cloudflare Workers AI failed: 410 Client Error: Gone for url: https://api.cloudflare.com/client/v4/accounts/84bcc34d21378ce5ed2097b5831114f3/ai/run/@cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Falling back to Hugging Face FLUX.1-schnell...
+
+[HuggingFace] Attempt 1/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 1/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 20s...
+[HuggingFace] Attempt 2/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 2/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 40s...
+[HuggingFace] Attempt 3/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 3/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 80s...
+[HuggingFace] Attempt 4/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 4/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+Hugging Face fallback also failed after 4 attempts.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 67, in patched_create_connection
+    return _orig_create_connection(address, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 974, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 259, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 245, in _generate_huggingface
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 170, in run_post
+    image_bytes = generator.generate_image(image_prompt)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 106, in generate_image
+    return self._generate_huggingface(prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 278, in _generate_huggingface
+    raise RuntimeError(
+RuntimeError: Hugging Face fallback also failed after 4 attempts.
