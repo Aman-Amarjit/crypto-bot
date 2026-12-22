@@ -47274,3 +47274,169 @@ Execution Completed Successfully!
 Published Post ID: 17933520129183462
 Timestamp: 2026-12-21T22:34:29.442059+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-22T10:02:47.078359+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI used for cyberattacks'
+Requesting content generation for topic: 'AI used for cyberattacks'...
+Fetching latest news headlines from Google News for query: 'AI used for cyberattacks (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGZDWklRWnJ3Sm93ZmRyNG90eUx5cG5ZSXVWYWQ2LUtnMnFWckt1ZmE4ZzlSN3l6MnM4bnB6Ul9qeDhwLTRQRjlCam14LXpiZTlfOXhZdVNmRGJCczVfTjBuT3MwMFFKLW9WUDNVU2pyMHRzdXNNYlpMbVNJblpFUFJYc1MxMXhMTktvY2QtVllrbEZVX0VGbFhUVEZTaU9XMDRfczY4TzF3X00?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEtpWGdQRDhXdU9JQ0VJWUdZcXNnOHVaVHpOWkY5dTFIa3RsSTBJbDl5c0tDZzJnWllZU2I1NHhpcERpd0FMaGppS1BMdlJmVGdMZGtpOC1wcldOb0FmS2lVUkZneGI4ZnZZaUh3V28yZ1k2TlFzdmZscHd1X1pIT0o4dWtyaHY4TFBrSnVhcVk1NmQ2ek5oaHhJQQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUQxR2Q2TGthZVpmc1hsamVLNC10eEtJbTJlV25IRXBtbWE1djBRTFpXaU5uLUNMZTNUaFZhUThiTTVKVG9lMW1TcXJVc1cwNzdzNXZ6djlrVXJpVndXc1UyOFkxWkhBOXc2d1FzTWtESU90dzA2TkpKbkdrR0FFUHQxQmhpQnhFV2I4NW9KeGo0T2ZtdVFJejdrclNfMExNY3VUTDdESExDQVFzYlJyMVItMA?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWtjdF93cDlRV2tfUUJjUkdrVTBtdk53cDhhb3k4Q3MtckFRY2ZJZVJOOHRRUjZ4RF94UTdnV1RwMXJkb0V1MVVGSzRBRFozRTdteWx0RWlGN1lFb2pyaDAzTXBfdFRwYU90ZGFvWXRJRHJHemR1ejZrS2JGamd4ai1ndjA5dFJHcnBDc0ZSbVl4em84elA4UlFQQ29hRmJSUTRDbzFMY2p0c0FsUHfSAbMBQVVfeXFMT3JyU0VuaEhlNktwNzZ3N2w5Q3pTZW4wR2VOY3FFSnpMb1dTZk5nWDRYZE9tek1IWWc5WnE4RExrQnRRWW8wVE1uZEtpM05EcWRXLTFxOWM2dlBUdzdTelVORGtOaFdiX0N5RlFVV1pTOFhEQ1lzYXM0aV9aZUg1d0VSMWlpRnhRWnROWFZJS1RGaTJCRGRDc3NJd2JfNHl6UXJjTlV0M2JJb3I1UjJ2ZHBTZXM?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The intersection of generative AI and hardware supply chains is becoming a critical blind spot for US defense infrastructure. Reports indicate that AI-driven ARTEX campaigns are specifically targeting chipmakers and federal agencies, likely automating the generation of sophisticated, context-aware payloads that evade traditional signature-based detection. As documented by Google News (https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5), how are you currently validating the integrity of AI-generated code within your semiconductor development pipelines?
+  - Image Prompt: A minimalist, high-end editorial illustration depicting a microscopic view of a silicon wafer. The surface is rendered in cool, metallic grays and deep blues, with subtle, organic neural network patterns etched into the circuitry, symbolizing the fusion of AI and hardware. The lighting is soft and diffuse, creating a sense of precision and tension. No text, no logos, no glowing shields, no binary rain. Focus on the intricate, geometric complexity of the chip architecture interacting with abstract, fluid data streams.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20high-end%20editorial%20illustration%20depicting%20a%20microscopic%20view%20of%20a%20silicon%20wafer.%20The%20surface%20is%20rendered%20in%20cool%2C%20metallic%20grays%20and%20deep%20blues%2C%20with%20subtle%2C%20organic%20neural%20network%20patterns%20etched%20into%20the%20circuitry%2C%20symbolizing%20the%20fusion%20of%20AI%20and%20hardware.%20The%20lighting%20is%20soft%20and%20diffuse%2C%20creating%20a%20sense%20of%20precision%20and%20tension.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%2C%20no%20binary%20rain.%20Focus%20on%20the%20intricate%2C%20geometric%20complexity%20of%20the%20chip%20architecture%20interacting%20with%20abstract%2C%20fluid%20data%20streams.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2 for model 'flux' failed: 503 Server Error: Service Unavailable for url: https://image.pollinations.ai/prompt/A%20minimalist%2C%20high-end%20editorial%20illustration%20depicting%20a%20microscopic%20view%20of%20a%20silicon%20wafer.%20The%20surface%20is%20rendered%20in%20cool%2C%20metallic%20grays%20and%20deep%20blues%2C%20with%20subtle%2C%20organic%20neural%20network%20patterns%20etched%20into%20the%20circuitry%2C%20symbolizing%20the%20fusion%20of%20AI%20and%20hardware.%20The%20lighting%20is%20soft%20and%20diffuse%2C%20creating%20a%20sense%20of%20precision%20and%20tension.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%2C%20no%20binary%20rain.%20Focus%20on%20the%20intricate%2C%20geometric%20complexity%20of%20the%20chip%20architecture%20interacting%20with%20abstract%2C%20fluid%20data%20streams.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Retrying in 5s...
+Attempt 2/2: Model 'flux' queue full (402).
+Model 'flux' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'turbo'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20high-end%20editorial%20illustration%20depicting%20a%20microscopic%20view%20of%20a%20silicon%20wafer.%20The%20surface%20is%20rendered%20in%20cool%2C%20metallic%20grays%20and%20deep%20blues%2C%20with%20subtle%2C%20organic%20neural%20network%20patterns%20etched%20into%20the%20circuitry%2C%20symbolizing%20the%20fusion%20of%20AI%20and%20hardware.%20The%20lighting%20is%20soft%20and%20diffuse%2C%20creating%20a%20sense%20of%20precision%20and%20tension.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%2C%20no%20binary%20rain.%20Focus%20on%20the%20intricate%2C%20geometric%20complexity%20of%20the%20chip%20architecture%20interacting%20with%20abstract%2C%20fluid%20data%20streams.?nologo=true&width=1024&height=1024&model=turbo&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'turbo' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'turbo' queue full (402).
+Model 'turbo' queue limits reached. Trying next fallback model...
+
+[Pollinations] Trying model 'default'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20high-end%20editorial%20illustration%20depicting%20a%20microscopic%20view%20of%20a%20silicon%20wafer.%20The%20surface%20is%20rendered%20in%20cool%2C%20metallic%20grays%20and%20deep%20blues%2C%20with%20subtle%2C%20organic%20neural%20network%20patterns%20etched%20into%20the%20circuitry%2C%20symbolizing%20the%20fusion%20of%20AI%20and%20hardware.%20The%20lighting%20is%20soft%20and%20diffuse%2C%20creating%20a%20sense%20of%20precision%20and%20tension.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%2C%20no%20binary%20rain.%20Focus%20on%20the%20intricate%2C%20geometric%20complexity%20of%20the%20chip%20architecture%20interacting%20with%20abstract%2C%20fluid%20data%20streams.?nologo=true&width=1024&height=1024&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Attempt 1/2: Model 'default' queue full (402).
+Waiting 5s before retry...
+Attempt 2/2: Model 'default' queue full (402).
+Model 'default' queue limits reached. Trying next fallback model...
+
+[ImageGenerator] All Pollinations models failed: All models in the Pollinations chain failed.
+[ImageGenerator] Attempting fallback to Cloudflare Workers AI...
+[Cloudflare] Using configured account ID: 84bcc34d21378ce5ed2097b5831114f3
+[Cloudflare] Generating image using model: @cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Cloudflare Workers AI failed: 410 Client Error: Gone for url: https://api.cloudflare.com/client/v4/accounts/84bcc34d21378ce5ed2097b5831114f3/ai/run/@cf/stabilityai/stable-diffusion-xl-base-1.0
+[ImageGenerator] Falling back to Hugging Face FLUX.1-schnell...
+
+[HuggingFace] Attempt 1/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 1/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 20s...
+[HuggingFace] Attempt 2/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 2/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 40s...
+[HuggingFace] Attempt 3/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 3/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+Retrying in 80s...
+[HuggingFace] Attempt 4/4...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via cloudflare-dns.com...
+[DoH] Attempting to resolve 'api-inference.huggingface.co' via dns.google...
+[HuggingFace] Attempt 4/4 failed: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+Hugging Face fallback also failed after 4 attempts.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 67, in patched_create_connection
+    return _orig_create_connection(address, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 974, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 259, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 245, in _generate_huggingface
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/black-forest-labs/FLUX.1-schnell (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno -5] No address associated with hostname)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 170, in run_post
+    image_bytes = generator.generate_image(image_prompt)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 106, in generate_image
+    return self._generate_huggingface(prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/image_generator.py", line 278, in _generate_huggingface
+    raise RuntimeError(
+RuntimeError: Hugging Face fallback also failed after 4 attempts.
