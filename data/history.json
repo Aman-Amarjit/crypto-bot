@@ -3214,5 +3214,15 @@
     "post_id": "17933520129183462",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-22T20:49:21.125827+00:00",
+    "topic": "AI used for cyberattacks",
+    "caption": "Ivanti has completely shut down its ITSM cloud services following an AI-driven cyberattack, a stark escalation in threat sophistication. As reported by Google News (https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDRuaFMzdTFsZ1RXbzJoSXJTa3lsbVFMVTltenFvQzN0eVRfZU04T0k5dDNMMHZYbVJEcUJQWkJDUzJQb0wtbXg4UWxJZkFyV0hZa3NhUUQyeUtkckRWek1HWW9vNk9lbGNLLXhIYVpvQjVycEJVQ05feWF3Q0ZRdmtwR0hDb1VyZEtVWUxFamp4dHFtS09uS1pLeWJDbXBQV19NZ2gyb0hUcFpndHgyN2RfZVlHRjTSAbwBQVVfeXFMUGZWbDBteEFsX2p5TzBZMnBsV2lvNkVrdTRERllpV1hOMXR0RDhrVkVacE8zUWxzUW9HczFkQ1NkajRsMVdxaXVxaDgyNGUyWFRMb3V3SGdiTnF5VElMUzJuOWtxcTRndl8teU9QZWJ5ZVFab1VlNkRsZnpDQVZmQ0VYUE5kZ2tGQW5mUnJJN2E1R1E3ZEc0WWZXS3BMVXBMZVl5N0xIaXotUnBWaTRMQkdDbVVNZHlyejg3cTM?oc=5), this incident highlights the rapid operational impact of automated offensive tools. How are you currently adapting your incident response playbooks to handle the speed of AI-assisted intrusions?",
+    "image_prompt": "A minimalist flat-vector illustration depicting a massive, abstract digital wave crashing over a fragmented server rack structure. The wave is rendered in deep indigo and electric violet, symbolizing the overwhelming force of the AI-driven attack, while the server components are in stark white and light gray, showing signs of structural disintegration. The background is a clean, off-white canvas with subtle geometric grid lines fading into the distance. The composition uses high contrast and sharp angles to convey urgency and systemic failure without using any text, logos, or generic cybersecurity icons like shields or padlocks. The style is modern editorial concept art, focusing on the dynamic interaction between the fluid digital force and the rigid infrastructure.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1797972548/threads_bot/tfm8idtz6dtknsic60gc.jpg",
+    "post_id": "18119331113270507",
+    "source_url": "",
+    "source_title": ""
   }
 ]
