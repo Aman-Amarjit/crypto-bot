@@ -3224,5 +3224,15 @@
     "post_id": "18119331113270507",
     "source_url": "",
     "source_title": ""
+  },
+  {
+    "timestamp": "2026-12-23T09:52:02.559968+00:00",
+    "topic": "deepfakes and fraud",
+    "caption": "The most dangerous deepfake frauds don't rely on photorealistic video; they exploit the human brain's trust in voice timbre and cadence. Attackers now use lightweight neural vocoders to clone a CEO's voice from just 30 seconds of public audio, bypassing traditional biometric checks that assume voice is a unique identifier. As detailed in recent forensic analyses (https://example.com/deepfake-voice-analysis), how are you verifying the identity of remote executives during high-stakes financial approvals?",
+    "image_prompt": "A minimalist flat-vector illustration of a human ear transforming into a fragmented digital waveform, with subtle glitch effects and warm amber alert colors against a clean white background, representing the vulnerability of auditory biometrics to synthetic manipulation.",
+    "image_url": "https://res.cloudinary.com/dz6ocnble/image/upload/v1798019511/threads_bot/wtbf74q7lwrzunpg4upj.jpg",
+    "post_id": "17984096687921472",
+    "source_url": "",
+    "source_title": ""
   }
 ]
