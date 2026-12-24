@@ -47795,3 +47795,65 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-24T10:11:12.721014+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFllVVBjdUM3RFlBZ1VDTzV1ejIxOWxGZHltU3M2aTYtbzRETDhsOGpoR0c4cENPRHh5UkxOY0pjWXhnb09BbGk3SzlONUxTM1NpbXZ6V0tkS21LUS1ob3Z1akpnNUc4M1k4X2R1ZmI2ZmNPdGw2cWxpdEs4RG1MSktFeTk4NXJFRHdwMHI0M1pmQUdDVDRDeUdzS1BySnVLN0dBcmFMNWdtM0dvZkZBeGp2cm5aS1l5?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0NVaGxjT19LYkZIRGo1bTlZOEdwNnN4Wmc3WUpxQmsxSGxZVUs5T3dQZXM0NDIzcDMyTVVsUUdqUkJ5ell3MDQwTjh4Y1poWWNYUERvMlBPdUlQeW5qLWIyeDZoSGQxYzlILWhXenRtNWFZVVVWbE1DNVFBRXgwMDhjSGNUNFhMWlBHTFRRZXlNaDhoNGpCTmZZMlNTWXYwUFE?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1BJYVpveTRGSHFXclJwNDNZcWVuZDNfNGdfekY5cnNMaDhuakxLdkJFYzhtNjdLaW1wZ2stNEFBb21sTnFobVBCeUZvMjlqOUdzOFIwWGk4eUx1UjI2YkhCYnB2TzR1NlVMbFktTnhfa0IzeVZidlUtbi1TRTgtbUE5cw?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm50ZFJ4bWl5X3FvdHE0UXZDU2J1M0FIcDhGcXBEMzZzUzJnSlFLUmp0Umd0TFNaRlpuWlhKeV96aUU1YzAxSXhkMElRcU40anJFNnZiMml0OEJSY044QkRWUk4xRXlvSUZCOTVzWmtPc0o3bUVtNU5xYk9uaE9YdDhoaw?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnp0WTdMUXhyWGtBYkJCaU02WlQ5UVRIT3A4QTd0c2RGdWJtc0daYjZVQ2d3RnZoOGRabkFaVG9ULWV1SUhHak51MVk3U2R5N1ZSbXB1dzVUNkV4Tjk0Z2hVclVpeGFFLVZmb010TXRteHVPRFhYUjZ0RDZ2MmJEVHFfN2pLZTNIMmxramw2LUdsTEw4NnlieGNhcWRkdDNyekVPeE43MA?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFllVVBjdUM3RFlBZ1VDTzV1ejIxOWxGZHltU3M2aTYtbzRETDhsOGpoR0c4cENPRHh5UkxOY0pjWXhnb09BbGk3SzlONUxTM1NpbXZ6V0tkS21LUS1ob3Z1akpnNUc4M1k4X2R1ZmI2ZmNPdGw2cWxpdEs4RG1MSktFeTk4NXJFRHdwMHI0M1pmQUdDVDRDeUdzS1BySnVLN0dBcmFMNWdtM0dvZkZBeGp2cm5aS1l5?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ❌ Failed (attempt 1/3). Issues:
+  - FABRICATED STATS/CLAIMS: The caption claims the advisory notes that adversaries are automating exploitation 'at a speed that outpaces traditional patching cycles.' This specific comparative claim regarding speed versus patching cycles is not present in the provided source headline, which only mentions 'exploited network device flaws' and 'AI-powered attacks.'
+  - SCOPE CREEP: The caption interprets the headline's mention of 'AI-powered attacks' as 'AI-driven attack logic' specifically 'weaponizing' the flaws in a way that implies a direct causal mechanism and specific operational detail (automating hardware-level vulnerability exploitation) that is not explicitly supported by the brief headline text.
+  [FactChecker] Running fact-check on attempt 2...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: InfraTrust is flagging a concerning convergence where exploited network device flaws are meeting AI-powered attacks. The advisory highlights a shift toward automated threat vectors that leverage existing hardware vulnerabilities, as documented by Google News (https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFllVVBjdUM3RFlBZ1VDTzV1ejIxOWxGZHltU3M2aTYtbzRETDhsOGpoR0c4cENPRHh5UkxOY0pjWXhnb09BbGk3SzlONUxTM1NpbXZ6V0tkS21LUS1ob3Z1akpnNUc4M1k4X2R1ZmI2ZmNPdGw2cWxpdEs4RG1MSktFeTk4NXJFRHdwMHI0M1pmQUdDVDRDeUdzS1BySnVLN0dBcmFMNWdtM0dvZkZBeGp2cm5aS1l5?oc=5). How are you currently isolating AI-driven traffic from standard botnet noise in your perimeter logs?
+  - Image Prompt: A minimalist flat-vector illustration of a fragmented network node dissolving into abstract, flowing data streams. The scene uses a cool palette of slate blue and muted teal, with sharp geometric shards representing compromised hardware components. No text, no logos, no glowing shields or padlocks. The composition emphasizes the tension between rigid infrastructure and fluid, intelligent intrusion, rendered in a clean, modern editorial style with soft gradients and precise lines.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20fragmented%20network%20node%20dissolving%20into%20abstract%2C%20flowing%20data%20streams.%20The%20scene%20uses%20a%20cool%20palette%20of%20slate%20blue%20and%20muted%20teal%2C%20with%20sharp%20geometric%20shards%20representing%20compromised%20hardware%20components.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%20or%20padlocks.%20The%20composition%20emphasizes%20the%20tension%20between%20rigid%20infrastructure%20and%20fluid%2C%20intelligent%20intrusion%2C%20rendered%20in%20a%20clean%2C%20modern%20editorial%20style%20with%20soft%20gradients%20and%20precise%20lines.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798107081/threads_bot/ucbggmz3yojli0bl9jua.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (657) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"AtiGGp3j52WMZALV-7FvT6S"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
