@@ -48166,3 +48166,67 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-25T20:30:51.157718+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMingFBVV95cUxQdFRmN09Pc0pXV2x2NjZUbHBCbHNwSElwNFBLbmdwanpzb3ZCbXJ4VHhRWkFUVVV3akpYVlpSYkVWeEkzMlBxVGt6M1lzYUt2a05jU3BXMkNKamJ5T25mX1c4RVl0Z2M1WGxCdi1JSW9iXy0zSURsZGNHRHlmckRzRHB4cnFEcVpMeHhVVDgyOGxLWXd5c3d0b3d2LWR1QQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihwRBVV95cUxOTzNtN3RWLUxlMVNaMlFBa1dzZFV4LThYOHZLMGdsbE5uVU5wQXF3M3lSMFFsT19YazhBOE9ZdER5OXJYUkFOMDh4MUJ6UkNxRlZsdVBFSnp1SS1weFVxd0haamhTeXZidlMyamxEaXQ2eXE4S3BScmVlUHBkTWZWWUozOXE5Tm9NQ2dBVWdOUWlkQk05VjJWbmZZQmdPZW5SbWpid29ZZk80bjNiQW0tcjBSdHM1QU9DaUZmM0lNNmxYSDRLak95WnZrem1MeFZKNWpKMDlyb1lLdmJnSmREanUyam5YREJvQ2l3dzF3SDVGamZOenAxSkNyekEzNGNMcEtqYlFVWmRmVnh6UTM0cXlQX25YR3NJWnhaMkF5Y19ROUhDY0tIc1ZUc2FPdUQ0aTA3UlFYVnpvUjkxZmVndjBRcWplTFN1eXdvQ2laWEprQ05WZFZ3NUlTanBtX0VPTE5yWTVQRWw4V1NGM3RibTVIWHh1aXFaMExCdllNNG80dTJlN2pTcjRKRW5oSDRvZW55cDBMS0g3cGtnSGdlakZqSW9pR3Z5cTFkYzZ5WUNVYjRjbkMtZ0d3b3RfS1gtTXF0UmYyUFBPTWQ5V1dtWHB1UkIxU2FfWlNIRFl1eGZMRmoyMVdVVmZSZExRMFBSeDBwMDhqQmdtbS1HWEJiYXMtUGlpQk0?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0hzcDR2b3UxVFhUdkozMEFkdDhNel9tN3p5eTZlS2plVWNpUGpMODZhUjVTR0wxTEUwX0s2X2Etdjk2bHhPRWE1MU0zXzhkSnBRdnRmVFdkVU1RLXpOVXFia3A4aXZ6U1Y0WGxrNHJ6WVRsTGM1Q1ZiSU9ZY1ZPRkNNVVk?oc=5
+Failed to decode URL: Failed to fetch data attributes from Google News.
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMingFBVV95cUxQdFRmN09Pc0pXV2x2NjZUbHBCbHNwSElwNFBLbmdwanpzb3ZCbXJ4VHhRWkFUVVV3akpYVlpSYkVWeEkzMlBxVGt6M1lzYUt2a05jU3BXMkNKamJ5T25mX1c4RVl0Z2M1WGxCdi1JSW9iXy0zSURsZGNHRHlmckRzRHB4cnFEcVpMeHhVVDgyOGxLWXd5c3d0b3d2LWR1QQ?oc=5
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1303. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+  [FactChecker] Running fact-check on attempt 3...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: A zero-click remote code execution chain is now actively compromising devices through Google Messages, bypassing user interaction entirely. This exploit leverages a specific parsing vulnerability in the messaging protocol to inject malicious payloads directly into the system memory, as documented by Google News (https://news.google.com/rss/articles/CBMingFBVV95cUxQdFRmN09Pc0pXV2x2NjZUbHBCbHNwSElwNFBLbmdwanpzb3ZCbXJ4VHhRWkFUVVV3akpYVlpSYkVWeEkzMlBxVGt6M1lzYUt2a05jU3BXMkNKamJ5T25mX1c4RVl0Z2M1WGxCdi1JSW9iXy0zSURsZGNHRHlmckRzRHB4cnFEcVpMeHhVVDgyOGxLWXd5c3d0b3d2LWR1QQ?oc=5). How are you currently isolating your messaging stack from core system processes to mitigate such silent intrusions?
+  - Image Prompt: A minimalist flat-vector illustration of a smartphone screen dissolving into fragmented geometric shards, with a subtle, invisible wave pattern emanating from the center to represent a zero-click signal. The color palette consists of muted slate greys, soft electric blues, and stark white highlights, creating a clean, modern editorial aesthetic. The composition focuses on the concept of silent intrusion and data fragmentation, avoiding any human figures, text, or generic security icons like shields or locks. The style is sophisticated and abstract, emphasizing the fragility of device integrity against invisible threats.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%20flat-vector%20illustration%20of%20a%20smartphone%20screen%20dissolving%20into%20fragmented%20geometric%20shards%2C%20with%20a%20subtle%2C%20invisible%20wave%20pattern%20emanating%20from%20the%20center%20to%20represent%20a%20zero-click%20signal.%20The%20color%20palette%20consists%20of%20muted%20slate%20greys%2C%20soft%20electric%20blues%2C%20and%20stark%20white%20highlights%2C%20creating%20a%20clean%2C%20modern%20editorial%20aesthetic.%20The%20composition%20focuses%20on%20the%20concept%20of%20silent%20intrusion%20and%20data%20fragmentation%2C%20avoiding%20any%20human%20figures%2C%20text%2C%20or%20generic%20security%20icons%20like%20shields%20or%20locks.%20The%20style%20is%20sophisticated%20and%20abstract%2C%20emphasizing%20the%20fragility%20of%20device%20integrity%20against%20invisible%20threats.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798230665/threads_bot/t8kyi64kq0fckel7umpc.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (692) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"AjIkqujDc1jFCkGvY3JsbTh"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
