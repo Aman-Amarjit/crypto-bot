@@ -48085,3 +48085,37 @@ Error in Auto-Reply loop: 400 Client Error: Bad Request for url: https://graph.t
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-25T11:13:38.229601+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-25T15:44:33.482082+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Generating daily thought via Groq...
+
+Generated Thought:
+  TLS 1.3 mandates forward secrecy by design.
+I focus on how ephemeral Diffie-Hellman keys prevent long-term decryption of recorded sessions even if private keys leak later.
+This isolation breaks the 'harvest now, decrypt later' model used by state actors.
+RFC 8446 requires 2048-bit minimum DHE groups, so are your legacy systems still negotiating static RSA key exchange?
+
+Publishing thought as standard post to Threads...
+Creating Threads text container...
+Threads API Error Details during text container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"A3Dn9MWKbW5NP_niDYW5sus"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Daily Thought Bot Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/thought.py", line 170, in main
+    run_thought(force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/thought.py", line 140, in run_thought
+    post_id = threads.publish_text_post(thought, is_ghost_post=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 186, in publish_text_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 183, in publish_text_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
