@@ -48230,3 +48230,65 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-26T09:48:13.601023+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihwRBVV95cUxOTzNtN3RWLUxlMVNaMlFBa1dzZFV4LThYOHZLMGdsbE5uVU5wQXF3M3lSMFFsT19YazhBOE9ZdER5OXJYUkFOMDh4MUJ6UkNxRlZsdVBFSnp1SS1weFVxd0haamhTeXZidlMyamxEaXQ2eXE4S3BScmVlUHBkTWZWWUozOXE5Tm9NQ2dBVWdOUWlkQk05VjJWbmZZQmdPZW5SbWpid29ZZk80bjNiQW0tcjBSdHM1QU9DaUZmM0lNNmxYSDRLak95WnZrem1MeFZKNWpKMDlyb1lLdmJnSmREanUyam5YREJvQ2l3dzF3SDVGamZOenAxSkNyekEzNGNMcEtqYlFVWmRmVnh6UTM0cXlQX25YR3NJWnhaMkF5Y19ROUhDY0tIc1ZUc2FPdUQ0aTA3UlFYVnpvUjkxZmVndjBRcWplTFN1eXdvQ2laWEprQ05WZFZ3NUlTanBtX0VPTE5yWTVQRWw4V1NGM3RibTVIWHh1aXFaMExCdllNNG80dTJlN2pTcjRKRW5oSDRvZW55cDBMS0g3cGtnSGdlakZqSW9pR3Z5cTFkYzZ5WUNVYjRjbkMtZ0d3b3RfS1gtTXF0UmYyUFBPTWQ5V1dtWHB1UkIxU2FfWlNIRFl1eGZMRmoyMVdVVmZSZExRMFBSeDBwMDhqQmdtbS1HWEJiYXMtUGlpQk0?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0hzcDR2b3UxVFhUdkozMEFkdDhNel9tN3p5eTZlS2plVWNpUGpMODZhUjVTR0wxTEUwX0s2X2Etdjk2bHhPRWE1MU0zXzhkSnBRdnRmVFdkVU1RLXpOVXFia3A4aXZ6U1Y0WGxrNHJ6WVRsTGM1Q1ZiSU9ZY1ZPRkNNVVk?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkNVb1RJdXhFdUM5Z0ZheUVJekV6c2ZVeVJoU1hDYXdmNmVuNmxiTDM5X1Blb2JtRk5RSkpwQ3EwdjBkcHF2Q1hHSVBCTXl0MktHLVNwSzMwV3lNNHNqcGJDQXl2RnU0dXZ2UWIzUjY0T2tVd0Z0M3lnd1VoRlJKdjBaM3JHTTU2R3dhd2lTNEk1OXduQy1MUlRaQVFqbnJxLVdhaGZ2TjVtRVQ2UjdCQlRXaEhaVHVZUDluTEpR?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWgyeDFpeS1iTGhCWWhMSEcyS3BqN0tZTzJhMmlFbTVZSENnV0pHMjA0TXEwQjJqakQzZ2dUNjZBbGdzOFNDTFRpUkU2VUFZQ1hnQUhpVDRGUzVGVUFNX2MyRWFZSEhtcXlpR3dEMUFHcW90aWU4SloyRnczbzFxSA?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxPN25jeE5BY1NJWE1tcmItV1lyd1lVcTBVdWVpMGRMMkF4dWhKcXBhWDVVSmJ3OTRrZldack0zaTBkYmJmeEdPbTF6RDZkWl9BcmhsYVQ0ay1STDVWYkl4LTF0bVowS2pud3IxRHhmUGNxZElJNjF0X2dTSHdHT01GU2g4R3gtcDNlRDdDOVZ3?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMihwRBVV95cUxOTzNtN3RWLUxlMVNaMlFBa1dzZFV4LThYOHZLMGdsbE5uVU5wQXF3M3lSMFFsT19YazhBOE9ZdER5OXJYUkFOMDh4MUJ6UkNxRlZsdVBFSnp1SS1weFVxd0haamhTeXZidlMyamxEaXQ2eXE4S3BScmVlUHBkTWZWWUozOXE5Tm9NQ2dBVWdOUWlkQk05VjJWbmZZQmdPZW5SbWpid29ZZk80bjNiQW0tcjBSdHM1QU9DaUZmM0lNNmxYSDRLak95WnZrem1MeFZKNWpKMDlyb1lLdmJnSmREanUyam5YREJvQ2l3dzF3SDVGamZOenAxSkNyekEzNGNMcEtqYlFVWmRmVnh6UTM0cXlQX25YR3NJWnhaMkF5Y19ROUhDY0tIc1ZUc2FPdUQ0aTA3UlFYVnpvUjkxZmVndjBRcWplTFN1eXdvQ2laWEprQ05WZFZ3NUlTanBtX0VPTE5yWTVQRWw4V1NGM3RibTVIWHh1aXFaMExCdllNNG80dTJlN2pTcjRKRW5oSDRvZW55cDBMS0g3cGtnSGdlakZqSW9pR3Z5cTFkYzZ5WUNVYjRjbkMtZ0d3b3RfS1gtTXF0UmYyUFBPTWQ5V1dtWHB1UkIxU2FfWlNIRFl1eGZMRmoyMVdVVmZSZExRMFBSeDBwMDhqQmdtbS1HWEJiYXMtUGlpQk0?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ❌ Failed (attempt 1/3). Issues:
+  - The source headline is 'Claude’s constitution', which refers to Anthropic's published document outlining the model's values and behavioral guidelines. The caption describes it as a 'foundational constraint set that dictates how the model interprets ambiguous user intent, effectively hard-coding ethical boundaries into the inference pipeline rather than relying on post-hoc filtering.' This is a specific technical claim about the implementation architecture (hard-coding vs. post-hoc filtering) that is not supported by the provided headline. The headline only identifies the document's title, not its technical mechanism or architectural layer.
+  - The caption frames the topic as 'The debate around AI surveillance', which is a scope creep/conflation issue. 'Claude's constitution' is about AI safety, ethics, and alignment, not surveillance. There is no mention of surveillance in the source headline.
+  [FactChecker] Running fact-check on attempt 2...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: Anthropic’s newly published 'Claude’s constitution' shifts the conversation from opaque black-box behavior to explicit, auditable value alignment. Rather than relying on implicit training signals, this document codifies the ethical boundaries and decision-making heuristics that guide the model’s responses, offering a rare glimpse into the structural logic of modern LLM safety. As detailed in the coverage (https://news.google.com/rss/articles/CBMihwRBVV95cUxOTzNtN3RWLUxlMVNaMlFBa1dzZFV4LThYOHZLMGdsbE5uVU5wQXF3M3lSMFFsT19YazhBOE9ZdER5OXJYUkFOMDh4MUJ6UkNxRlZsdVBFSnp1SS1weFVxd0haamhTeXZidlMyamxEaXQ2eXE4S3BScmVlUHBkTWZWWUozOXE5Tm9NQ2dBVWdOUWlkQk05VjJWbmZZQmdPZW5SbWpid29ZZk80bjNiQW0tcjBSdHM1QU9DaUZmM0lNNmxYSDRLak95WnZrem1MeFZKNWpKMDlyb1lLdmJnSmREanUyam5YREJvQ2l3dzF3SDVGamZOenAxSkNyekEzNGNMcEtqYlFVWmRmVnh6UTM0cXlQX25YR3NJWnhaMkF5Y19ROUhDY0tIc1ZUc2FPdUQ0aTA3UlFYVnpvUjkxZmVndjBRcWplTFN1eXdvQ2laWEprQ05WZFZ3NUlTanBtX0VPTE5yWTVQRWw4V1NGM3RibTVIWHh1aXFaMExCdllNNG80dTJlN2pTcjRKRW5oSDRvZW55cDBMS0g3cGtnSGdlakZqSW9pR3Z5cTFkYzZ5WUNVYjRjbkMtZ0d3b3RfS1gtTXF0UmYyUFBPTWQ5V1dtWHB1UkIxU2FfWlNIRFl1eGZMRmoyMVdVVmZSZExRMFBSeDBwMDhqQmdtbS1HWEJiYXMtUGlpQk0?oc=5), does this level of transparency actually improve trust, or does it just expose the fragility of these hand-tuned guidelines?
+  - Image Prompt: A minimalist, premium editorial illustration featuring a translucent, geometric crystal structure floating in a soft, neutral gradient space. The crystal is composed of interconnected hexagonal layers, representing structured logic and alignment, with subtle warm amber highlights on the edges to suggest ethical warmth and human oversight. The style is clean, modern vector art with soft shadows and no text, avoiding any cyber-security clichés like shields or code rain. The composition is balanced and serene, emphasizing clarity and structural integrity.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20premium%20editorial%20illustration%20featuring%20a%20translucent%2C%20geometric%20crystal%20structure%20floating%20in%20a%20soft%2C%20neutral%20gradient%20space.%20The%20crystal%20is%20composed%20of%20interconnected%20hexagonal%20layers%2C%20representing%20structured%20logic%20and%20alignment%2C%20with%20subtle%20warm%20amber%20highlights%20on%20the%20edges%20to%20suggest%20ethical%20warmth%20and%20human%20oversight.%20The%20style%20is%20clean%2C%20modern%20vector%20art%20with%20soft%20shadows%20and%20no%20text%2C%20avoiding%20any%20cyber-security%20clich%C3%A9s%20like%20shields%20or%20code%20rain.%20The%20composition%20is%20balanced%20and%20serene%2C%20emphasizing%20clarity%20and%20structural%20integrity.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798278503/threads_bot/qbslox7vvdsxmixp7vwn.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (1277) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"Ay-mLWif72-HfmojJkHTw2Z"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
