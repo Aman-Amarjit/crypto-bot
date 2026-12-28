@@ -48682,3 +48682,50 @@ Error in Auto-Reply loop: 400 Client Error: Bad Request for url: https://graph.t
 Comment-Reply Execution Completed Successfully!
 Timestamp: 2026-12-27T21:38:11.194278+00:00 UTC
 ============================================================
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-28T11:14:59.519585+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTlDRGNrSGQ0NlVaTldtejJnY1IzUDVPRFNpeUR5OWxVN3U0bERhMm9QaFVyVnh2U0RKVW5ISERpSHNaaXplUkl3U1ZuUDNGY2lTMmFEd1RnbXZTS3Bvby16ZEVPTTNKdTRta05DenkyZGhhR3pablhhcDRzejlZYWY1OThNaENLakZqeklqTHRicXE1Vk1xZ1Vya3kyanRYZmJsdEg4Y0hmdS04Nkxrd3c1RQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihwRBVV95cUxOTzNtN3RWLUxlMVNaMlFBa1dzZFV4LThYOHZLMGdsbE5uVU5wQXF3M3lSMFFsT19YazhBOE9ZdER5OXJYUkFOMDh4MUJ6UkNxRlZsdVBFSnp1SS1weFVxd0haamhTeXZidlMyamxEaXQ2eXE4S3BScmVlUHBkTWZWWUozOXE5Tm9NQ2dBVWdOUWlkQk05VjJWbmZZQmdPZW5SbWpid29ZZk80bjNiQW0tcjBSdHM1QU9DaUZmM0lNNmxYSDRLak95WnZrem1MeFZKNWpKMDlyb1lLdmJnSmREanUyam5YREJvQ2l3dzF3SDVGamZOenAxSkNyekEzNGNMcEtqYlFVWmRmVnh6UTM0cXlQX25YR3NJWnhaMkF5Y19ROUhDY0tIc1ZUc2FPdUQ0aTA3UlFYVnpvUjkxZmVndjBRcWplTFN1eXdvQ2laWEprQ05WZFZ3NUlTanBtX0VPTE5yWTVQRWw4V1NGM3RibTVIWHh1aXFaMExCdllNNG80dTJlN2pTcjRKRW5oSDRvZW55cDBMS0g3cGtnSGdlakZqSW9pR3Z5cTFkYzZ5WUNVYjRjbkMtZ0d3b3RfS1gtTXF0UmYyUFBPTWQ5V1dtWHB1UkIxU2FfWlNIRFl1eGZMRmoyMVdVVmZSZExRMFBSeDBwMDhqQmdtbS1HWEJiYXMtUGlpQk0?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMie0FVX3lxTE9oemZjYzNtcUNfN0QzVkRWOHJhM3BoTndnd05zQkpQWG9vM1UyQWNzVWNOZnZER28yYzlzd1FBalZPaW5UdF9yMGVTa1ZONnFkU0RqVUdEUzViZmNhMjMyZGk4cVVfZWhtejFVR25zN3BBeFpUWDhsdU9kRQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMifkFVX3lxTE5MR1JLWFl3d0xHaFRMSU02am5GVFJfeDJKNjNzNEtuaERDQjVpRnJqVncxWC01YXJfUmI0WGpMNnlHOU9lb1pzaU5Ca1Jjcmx3dVBUdTVrMm1wbm9ENEtPWTRvYXVKaTdlOHBwSkRqR3pPd3BaN3IwODRaMzNaQQ?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+⚠️ Groq API status 429. Retrying in 3s...
+Groq API Error (429): {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01kjtdbcsrfs9a3pyaak91jdxv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1466. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 156, in run_post
+    content = groq.generate_content(topic)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 174, in generate_content
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/groq_client.py", line 168, in generate_content
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
