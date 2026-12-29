@@ -49015,3 +49015,60 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-29T21:48:35.738241+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1otNzN1TF9vZ1ZCYWlhWlgxc2pSeFdPZkNha3ZqLUQtU0tHTnA3LVQ4WW1FZ0ItT3BaX0pFUUtYV3RLWVExMmdkTzJVQmJGSlJJdkUyMTEzRWtqTi1RckJ2b0hPd0VWRDhJNGhLRDNGUGQwaDJGaVZQanZyV3F2WkRn?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjZaS0FTcWl1di1rX05XcVppTzRIZXh4MHhWTWRCQWRyVTU5T2xIUndVZmpmUHdCYTR4MU1BdDhiV0h6YXBTVWJiakV6NHdtV2RZbGVzT0R0a1AxMGFKYS1PdzJObWRrVjZvejdLcjJtczRkYl9jaDdVY2x4N0RzQ0JvMXpCeWlpcnhmNTR5Zw?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1otNzN1TF9vZ1ZCYWlhWlgxc2pSeFdPZkNha3ZqLUQtU0tHTnA3LVQ4WW1FZ0ItT3BaX0pFUUtYV3RLWVExMmdkTzJVQmJGSlJJdkUyMTEzRWtqTi1RckJ2b0hPd0VWRDhJNGhLRDNGUGQwaDJGaVZQanZyV3F2WkRn?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: Shifting from rigid task execution to autonomous goal-setting in security operations is quietly reshaping how we detect threats. When AI agents are given a strategic objective rather than a specific script, they begin to correlate disparate telemetry signals in ways that static rule engines simply cannot replicate. As explored in this recent analysis (https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1otNzN1TF9vZ1ZCYWlhWlgxc2pSeFdPZkNha3ZqLUQtU0tHTnA3LVQ4WW1FZ0ItT3BaX0pFUUtYV3RLWVExMmdkTzJVQmJGSlJJdkUyMTEzRWtqTi1RckJ2b0hPd0VWRDhJNGhLRDNGUGQwaDJGaVZQanZyV3F2WkRn?oc=5), does your current SOC architecture actually support the necessary feedback loops for such autonomous reasoning?
+  - Image Prompt: A minimalist, modern editorial illustration depicting a central, abstract neural network node radiating soft, warm amber light. Surrounding the core are fragmented, geometric data shards in cool slate blue and charcoal, dynamically converging toward the center to suggest autonomous goal alignment. The background is a clean, off-white canvas with subtle depth-of-field effects, emphasizing the contrast between structured data and organic intelligence. No text, no logos, no glowing shields, no binary code, no hooded figures. High-end vector art style, professional, calm, and sophisticated.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20modern%20editorial%20illustration%20depicting%20a%20central%2C%20abstract%20neural%20network%20node%20radiating%20soft%2C%20warm%20amber%20light.%20Surrounding%20the%20core%20are%20fragmented%2C%20geometric%20data%20shards%20in%20cool%20slate%20blue%20and%20charcoal%2C%20dynamically%20converging%20toward%20the%20center%20to%20suggest%20autonomous%20goal%20alignment.%20The%20background%20is%20a%20clean%2C%20off-white%20canvas%20with%20subtle%20depth-of-field%20effects%2C%20emphasizing%20the%20contrast%20between%20structured%20data%20and%20organic%20intelligence.%20No%20text%2C%20no%20logos%2C%20no%20glowing%20shields%2C%20no%20binary%20code%2C%20no%20hooded%20figures.%20High-end%20vector%20art%20style%2C%20professional%2C%20calm%2C%20and%20sophisticated.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798580923/threads_bot/vmipbxfia9bi9qzhzkuj.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (690) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"AB07o-Oevhhvol0GoKbRtOo"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
