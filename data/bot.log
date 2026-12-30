@@ -49072,3 +49072,60 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-30T10:37:31.064781+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ1hMeThBeE5rZjZMazFFV2hzaGZvNnlfR2dkMjdyU2JDN2E0Zm43WUI4eHFIYXRfYVJ5aVg5ejk4NG1jWUwxenNLc19QSzJ6bnRzeFVNUzNQR09LWURxTE1DbkJkLVNsdUxWbTl6UGJNaWtGUjBsYjRnM25aZ0RkSmoyWFpMWHpWY2pjLUkwNzVldw?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The theft of Gemini 4’s core model code is a critical breach that exposes the fragility of proprietary AI architectures. As confirmed by Google (https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5), this incident shifts the threat landscape from data exfiltration to intellectual property compromise. How are you securing the integrity of your own model weights against similar extraction attacks?
+  - Image Prompt: A minimalist, high-end editorial illustration depicting a fragmented, translucent geometric crystal structure suspended in a void. The crystal is composed of intricate, interlocking hexagonal layers that represent neural network pathways, with subtle iridescent gradients shifting from deep violet to electric blue. One section of the crystal is visibly displaced and drifting away, symbolizing a breach or extraction, leaving a jagged, glowing gap in the main structure. The background is a soft, matte charcoal grey with faint, abstract topographic lines suggesting digital depth. The style is clean, modern vector art with precise lines and no text, focusing on the tension between structural integrity and disintegration.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20high-end%20editorial%20illustration%20depicting%20a%20fragmented%2C%20translucent%20geometric%20crystal%20structure%20suspended%20in%20a%20void.%20The%20crystal%20is%20composed%20of%20intricate%2C%20interlocking%20hexagonal%20layers%20that%20represent%20neural%20network%20pathways%2C%20with%20subtle%20iridescent%20gradients%20shifting%20from%20deep%20violet%20to%20electric%20blue.%20One%20section%20of%20the%20crystal%20is%20visibly%20displaced%20and%20drifting%20away%2C%20symbolizing%20a%20breach%20or%20extraction%2C%20leaving%20a%20jagged%2C%20glowing%20gap%20in%20the%20main%20structure.%20The%20background%20is%20a%20soft%2C%20matte%20charcoal%20grey%20with%20faint%2C%20abstract%20topographic%20lines%20suggesting%20digital%20depth.%20The%20style%20is%20clean%2C%20modern%20vector%20art%20with%20precise%20lines%20and%20no%20text%2C%20focusing%20on%20the%20tension%20between%20structural%20integrity%20and%20disintegration.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798627059/threads_bot/ld2kem110f3dcd95neyl.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (628) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"AJS6JBw2ne05C00pQXMA9jw"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
