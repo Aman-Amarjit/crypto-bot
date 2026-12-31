@@ -49274,3 +49274,65 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
+============================================================
+Thread Manager for Cybersecurity Execution Started: 2026-12-31T10:41:32.063442+00:00 UTC
+============================================================
+Validating environment configuration...
+Configuration validated successfully.
+Using rotating topic: 'AI surveillance'
+Requesting content generation for topic: 'AI surveillance'...
+Fetching latest news headlines from Google News for query: 'AI surveillance (site:bleepingcomputer.com OR site:thehackernews.com OR site:arstechnica.com OR site:theverge.com OR site:wired.com OR site:darkreading.com) when:1d'...
+Decoding Google News URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjZsWWZOb1Y5RXg3QWI4eFZ3aHN2U3Q2V2RVS2VqangzdWh4VjlZZXhXYlpTeGM0TURMaDVYWDlJY1FqaWVxSjFmMHFpbUY0WDFSNnNfdTk1WWJ0MGhScTg0TnBfXy1fYXAzdEQ1NFgtcm9NU1dwcVV6NXNDV05QQWc5TjA0T3hHbXNzQ2NqNFdEWmNuT2NSem9YSHpoZjhhb19hZjRQVnNtcDVwZVRoX21YeGw?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMidEFVX3lxTFBXNW9rTXpOM0VEdVFqNHFJZDZKMThMRlNZUTNVR1dkdFRFUjM3MEV4NzU2ZHlnbHczVzk3dnF4TmotZTNYaXNfdjlHYkliS1BPQjJoQ3liR0taVnh0ZW1WU0FYdVltemRBd3dBQXJENHp6aGtZ?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmk2SXNZV2hrSEdkNHRWa2s0VldPTVZLaEU2Nktxd2FtZ0N0dElId3lCdTdJYjFuM2wyZFVqdWZ4SUl0LVRZSm05Y2pNdWN5clFwWHBNTTVvUC12N1Fud3RmMkUtS3piNmc4OWpSX0p0MU5iRTJZcTNDUlJfaHlJaDc4c3ZvcERVOUc2d0g1QXNlQkdGMU12YU1JUFg1SkNLTXNz?oc=5
+Failed to decode URL: None
+Decoding Google News URL: https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5
+Failed to decode URL: None
+Successfully retrieved 5 headlines.
+  [Dedup] 0 headline(s) filtered out as already published.
+Fetching article content from URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjZsWWZOb1Y5RXg3QWI4eFZ3aHN2U3Q2V2RVS2VqangzdWh4VjlZZXhXYlpTeGM0TURMaDVYWDlJY1FqaWVxSjFmMHFpbUY0WDFSNnNfdTk1WWJ0MGhScTg0TnBfXy1fYXAzdEQ1NFgtcm9NU1dwcVV6NXNDV05QQWc5TjA0T3hHbXNzQ2NqNFdEWmNuT2NSem9YSHpoZjhhb19hZjRQVnNtcDVwZVRoX21YeGw?oc=5
+  [FactChecker] Running fact-check on attempt 1...
+  [FactChecker] ❌ Failed (attempt 1/3). Issues:
+  - SCOPE CREEP: The caption claims the protocols are 'no longer considered secure against advanced state actors,' which is a specific security assessment not present in the provided headline. The headline only confirms 'weaknesses,' not a definitive loss of security against state actors.
+  - SCOPE CREEP: The caption asserts the disclosure is 'fundamentally shifting how we view post-quantum migration timelines.' This is an interpretive claim about industry impact that is not supported by the provided source headline, which only states the NSA confirmed weaknesses.
+  [FactChecker] Running fact-check on attempt 2...
+  [FactChecker] Warning: fact-check call failed (429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions). Soft pass.
+  [FactChecker] ✅ Passed.
+
+Generated Content:
+  - Caption: The NSA has officially confirmed weaknesses in ECC, DSA, and Diffie-Hellman cryptography, a disclosure that forces a hard look at our current encryption stacks. As documented by Google News (https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjZsWWZOb1Y5RXg3QWI4eFZ3aHN2U3Q2V2RVS2VqangzdWh4VjlZZXhXYlpTeGM0TURMaDVYWDlJY1FqaWVxSjFmMHFpbUY0WDFSNnNfdTk1WWJ0MGhScTg0TnBfXy1fYXAzdEQ1NFgtcm9NU1dwcVV6NXNDV05QQWc5TjA0T3hHbXNzQ2NqNFdEWmNuT2NSem9YSHpoZjhhb19hZjRQVnNtcDVwZVRoX21YeGw?oc=5), this validation of vulnerabilities in foundational algorithms is significant. How are you prioritizing the audit of legacy cryptographic implementations in your infrastructure?
+  - Image Prompt: A minimalist, isometric vector illustration of a fractured geometric crystal structure, representing broken cryptographic keys. The shards are suspended in a void, with subtle, warm amber light emanating from the cracks to signify vulnerability. The style is clean, modern editorial tech art with a palette of slate grey, soft white, and alert orange. No text, no logos, no human figures, no binary code, no shields or padlocks.
+
+Generating and downloading image from Pollinations.ai...
+
+[Pollinations] Trying model 'flux'...
+URL: https://image.pollinations.ai/prompt/A%20minimalist%2C%20isometric%20vector%20illustration%20of%20a%20fractured%20geometric%20crystal%20structure%2C%20representing%20broken%20cryptographic%20keys.%20The%20shards%20are%20suspended%20in%20a%20void%2C%20with%20subtle%2C%20warm%20amber%20light%20emanating%20from%20the%20cracks%20to%20signify%20vulnerability.%20The%20style%20is%20clean%2C%20modern%20editorial%20tech%20art%20with%20a%20palette%20of%20slate%20grey%2C%20soft%20white%2C%20and%20alert%20orange.%20No%20text%2C%20no%20logos%2C%20no%20human%20figures%2C%20no%20binary%20code%2C%20no%20shields%20or%20padlocks.?nologo=true&width=1024&height=1024&model=flux&key=sk_nqscgWfFImCJIbDRL3QtOEfIMW3hTpmG
+Successfully downloaded image from Pollinations using model 'flux'.
+Uploading image to Cloudinary...
+Cloudinary upload successful. Public URL: https://res.cloudinary.com/dz6ocnble/image/upload/v1798713701/threads_bot/ulsiufui91wpumgzxoxn.jpg
+Initiating Threads publication...
+⚠️ Warning: Caption length (659) exceeds Threads limit of 500 characters. Truncating to 500.
+Creating Threads media container...
+Threads API Error Details during container creation: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"A8Zq0U3aGrGY1jvPqOJitV2"}}
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Execution Failed with Error:
+400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 223, in main
+    run_post(topic=args.topic, force=args.force)
+  File "/home/runner/work/crypto-bot/crypto-bot/main.py", line 179, in run_post
+    post_id = threads.publish_post(public_url, caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 82, in publish_post
+    raise e
+  File "/home/runner/work/crypto-bot/crypto-bot/src/threads_client.py", line 79, in publish_post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://graph.threads.net/v1.0/27117688661222646/threads?access_token=THAAX9XsG8YNxBYmI3eFBXM1N0TzdnV2hpTldjMG5GUlMzUHJzRVJFUTVkeHBpb3p4UHE5WDNEZAUszamxWbm8xN25UTnZAwR1NOdFFSa2RqUk1vN3dreS1Kdmd3MERjU0JwN3ZAFQ3RZAS1hvaklkOElmRGNkbGN0VGMySEFtb2VueTFXdlNESTdUWE9OQlFKck0ZD
